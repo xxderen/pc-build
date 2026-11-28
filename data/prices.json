@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-28T04:51:40Z",
+  "updated_at": "2026-11-28T21:31:30Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-11-13T11:22:40Z"},
@@ -13,8 +13,8 @@
       ]
     },
     "board-b850-aorus-elite-wifi7-ice": {
-      "current": {"price": 153.0, "merchant": "Amazon.de", "url": "https://geizhals.de/gigabyte-b850-aorus-elite-wifi7-ice-a3380369.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-11-28T04:51:40Z"},
-      "notified": {"price": 153.0, "at": "2026-11-16T08:18:11Z", "kinds": ["drop", "target", "deal"]},
+      "current": {"price": 181.93, "merchant": "voelkner.de", "url": "https://geizhals.de/gigabyte-b850-aorus-elite-wifi7-ice-a3380369.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-11-28T21:31:30Z"},
+      "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 187.4, "geizhals"],
         ["2026-10-06T02:41:07Z", 162.0, "geizhals"],
@@ -39,7 +39,8 @@
         ["2026-11-12T00:02:26Z", 186.78, "geizhals"],
         ["2026-11-12T07:31:21Z", 186.79, "geizhals"],
         ["2026-11-14T13:56:34Z", 186.78, "geizhals"],
-        ["2026-11-16T08:18:11Z", 153.0, "geizhals"]
+        ["2026-11-16T08:18:11Z", 153.0, "geizhals"],
+        ["2026-11-28T21:31:30Z", 181.93, "geizhals"]
       ]
     },
     "case-lb600dx-white": {
@@ -438,7 +439,7 @@
       ]
     },
     "gpu-gigabyte-eagle-oc-ice-sff": {
-      "current": {"price": 1517.36, "merchant": "notebooksbilliger.de", "url": "https://geizhals.de/gigabyte-geforce-rtx-5070-ti-eagle-oc-ice-sff-16g-gv-n507teagleoc-ice-16gd-a3381837.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-11-28T04:51:40Z"},
+      "current": {"price": 1517.36, "merchant": "notebooksbilliger.de", "url": "https://geizhals.de/gigabyte-geforce-rtx-5070-ti-eagle-oc-ice-sff-16g-gv-n507teagleoc-ice-16gd-a3381837.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-11-28T21:31:30Z"},
       "notified": {"price": 1499.99, "at": "2026-11-18T10:29:20Z", "kinds": ["drop"]},
       "history": [
         ["2026-10-01T10:26:36Z", 1219.0, "geizhals"],
