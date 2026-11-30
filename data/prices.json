@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-11-29T19:30:30Z",
+  "updated_at": "2026-11-30T01:47:32Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-11-13T11:22:40Z"},
@@ -557,8 +557,8 @@
       ]
     },
     "mon-asus-rog-strix-xg27aqdmg": {
-      "current": {"price": 488.6, "merchant": "Easynotebooks.de", "url": "https://geizhals.de/asus-rog-strix-oled-xg27aqdmg-90lm0ah0-b01a70-a3206268.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-11-11T09:43:23Z"},
-      "notified": {"price": 479.0, "at": "2026-10-31T02:00:10Z", "kinds": ["drop"]},
+      "current": {"price": 541.99, "merchant": "electronis.de", "url": "https://geizhals.de/asus-rog-strix-oled-xg27aqdmg-90lm0ah0-b01a70-a3206268.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-11-30T01:47:32Z"},
+      "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 469.9, "geizhals"],
         ["2026-10-02T13:34:13Z", 489.9, "geizhals"],
@@ -573,12 +573,13 @@
         ["2026-10-25T18:07:05Z", 485.56, "geizhals"],
         ["2026-10-31T02:00:10Z", 479.0, "geizhals"],
         ["2026-11-04T21:23:31Z", 493.49, "geizhals"],
-        ["2026-11-11T02:10:16Z", 488.6, "geizhals"]
+        ["2026-11-11T02:10:16Z", 488.6, "geizhals"],
+        ["2026-11-30T01:47:32Z", 541.99, "geizhals"]
       ]
     },
     "mon-asus-rog-strix-xg27aqdmgr-gen2": {
-      "current": {"price": 449.99, "merchant": "Easynotebooks.de", "url": "https://geizhals.de/asus-rog-strix-oled-xg27aqdmg-gen2-xg27aqdmgr-90lm0cc0-b01171-a3610427.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-11-22T21:31:27Z"},
-      "notified": null,
+      "current": {"price": 418.99, "merchant": "Vglyk Supply", "url": "https://geizhals.de/asus-rog-strix-oled-xg27aqdmg-gen2-xg27aqdmgr-90lm0cc0-b01171-a3610427.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-11-30T01:47:32Z"},
+      "notified": {"price": 418.99, "at": "2026-11-30T01:47:32Z", "kinds": ["drop"]},
       "history": [
         ["2026-10-01T10:26:36Z", 436.99, "geizhals"],
         ["2026-10-07T20:03:38Z", 449.0, "geizhals"],
@@ -599,12 +600,13 @@
         ["2026-11-21T19:55:39Z", 431.57, "geizhals"],
         ["2026-11-22T00:05:51Z", 404.99, "geizhals"],
         ["2026-11-22T07:15:18Z", 447.0, "geizhals"],
-        ["2026-11-22T21:31:27Z", 449.99, "geizhals"]
+        ["2026-11-22T21:31:27Z", 449.99, "geizhals"],
+        ["2026-11-30T01:47:32Z", 418.99, "geizhals"]
       ]
     },
     "mon-gigabyte-mo27q28gr": {
-      "current": {"price": 449.0, "merchant": "computeruniverse.net", "url": "https://geizhals.de/gigabyte-mo27q28gr-a3779801.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-11-20T00:51:07Z"},
-      "notified": {"price": 449.0, "at": "2026-11-19T18:29:10Z", "kinds": ["drop", "deal"]},
+      "current": {"price": 506.85, "merchant": "Mindfactory", "url": "https://geizhals.de/gigabyte-mo27q28gr-a3779801.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-11-30T01:47:32Z"},
+      "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 511.13, "geizhals"],
         ["2026-10-02T13:34:13Z", 507.69, "geizhals"],
@@ -630,11 +632,12 @@
         ["2026-11-13T18:39:02Z", 459.0, "geizhals"],
         ["2026-11-16T18:46:23Z", 479.99, "geizhals"],
         ["2026-11-18T18:59:30Z", 468.37, "geizhals"],
-        ["2026-11-19T18:29:10Z", 449.0, "geizhals"]
+        ["2026-11-19T18:29:10Z", 449.0, "geizhals"],
+        ["2026-11-30T01:47:32Z", 506.85, "geizhals"]
       ]
     },
     "mon-msi-mag-272qp-qd-oled-x24": {
-      "current": {"price": 329.99, "merchant": "x-kom", "url": "https://geizhals.de/msi-mag-272qp-qd-oled-x24-9s6-3cf89a-001-a3808816.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-11-18T10:29:20Z"},
+      "current": {"price": 400.81, "merchant": "DigitalBayShop", "url": "https://geizhals.de/msi-mag-272qp-qd-oled-x24-9s6-3cf89a-001-a3808816.html?hloc=de", "source": "geizhals", "availability": "unavailable", "since": "2026-11-30T01:47:32Z"},
       "notified": {"price": 329.99, "at": "2026-11-18T10:29:20Z", "kinds": ["drop", "deal"]},
       "history": [
         ["2026-10-01T10:26:36Z", 375.9, "geizhals"],
@@ -825,7 +828,7 @@
       ]
     },
     "ssd-samsung-990-evo-plus-2tb": {
-      "current": {"price": 346.89, "merchant": "playox.de", "url": "https://geizhals.de/samsung-ssd-990-evo-plus-2tb-mz-v9s2t0bw-mz-v9s2t0b-a3316843.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-11-22T21:31:27Z"},
+      "current": {"price": 351.89, "merchant": "bueromarkt-ag.de", "url": "https://geizhals.de/samsung-ssd-990-evo-plus-2tb-mz-v9s2t0bw-mz-v9s2t0b-a3316843.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-11-30T01:47:32Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 299.0, "geizhals"],
@@ -845,7 +848,8 @@
         ["2026-11-18T10:29:20Z", 346.15, "geizhals"],
         ["2026-11-19T09:07:47Z", 346.89, "geizhals"],
         ["2026-11-21T19:55:39Z", 346.28, "geizhals"],
-        ["2026-11-22T07:15:18Z", 346.89, "geizhals"]
+        ["2026-11-22T07:15:18Z", 346.89, "geizhals"],
+        ["2026-11-30T01:47:32Z", 351.89, "geizhals"]
       ]
     },
     "ssd-wd-black-sn7100-2tb": {
