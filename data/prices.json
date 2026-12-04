@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-03T16:45:27Z",
+  "updated_at": "2026-12-04T09:05:48Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-11-13T11:22:40Z"},
@@ -50,7 +50,7 @@
       ]
     },
     "case-lb600dx-white": {
-      "current": {"price": 102.63, "merchant": "Mindfactory", "url": "https://geizhals.de/be-quiet-light-base-600-dx-white-bgw66-a3316851.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-11-18T18:59:30Z"},
+      "current": {"price": 102.61, "merchant": "Mindfactory", "url": "https://geizhals.de/be-quiet-light-base-600-dx-white-bgw66-a3316851.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-04T09:05:48Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 99.89, "geizhals"],
@@ -108,7 +108,8 @@
         ["2026-11-12T16:34:10Z", 89.9, "geizhals"],
         ["2026-11-16T18:46:23Z", 96.89, "geizhals"],
         ["2026-11-18T10:29:20Z", 96.84, "geizhals"],
-        ["2026-11-18T18:59:30Z", 102.63, "geizhals"]
+        ["2026-11-18T18:59:30Z", 102.63, "geizhals"],
+        ["2026-12-04T09:05:48Z", 102.61, "geizhals"]
       ]
     },
     "cover-aurora-learn-24pin-white": {
@@ -564,7 +565,7 @@
       "history": []
     },
     "gpu-zotac-solid-core-oc-white": {
-      "current": {"price": 1525.79, "merchant": "galaxus", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-03T16:45:27Z"},
+      "current": {"price": 1569.99, "merchant": "ARLT Computer", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-04T09:05:48Z"},
       "notified": {"price": 1525.79, "at": "2026-12-03T16:45:27Z", "kinds": ["drop"]},
       "history": [
         ["2026-10-04T09:20:23Z", 1161.49, "geizhals"],
@@ -573,7 +574,8 @@
         ["2026-11-27T14:41:09Z", 1518.99, "geizhals"],
         ["2026-11-27T23:12:52Z", 1569.99, "geizhals"],
         ["2026-12-02T14:00:23Z", 1547.67, "geizhals"],
-        ["2026-12-03T16:45:27Z", 1525.79, "geizhals"]
+        ["2026-12-03T16:45:27Z", 1525.79, "geizhals"],
+        ["2026-12-04T09:05:48Z", 1569.99, "geizhals"]
       ]
     },
     "hub-asiahorse-umbra": {
@@ -765,7 +767,7 @@
       ]
     },
     "ram-vengeance-rgb-white-c30w": {
-      "current": {"price": 619.0, "merchant": "galaxus", "url": "https://geizhals.de/corsair-vengeance-rgb-weiss-dimm-kit-32gb-cmh32gx5m2b6000c30w-a3000831.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-11-22T15:31:32Z"},
+      "current": {"price": 619.0, "merchant": "Amazon.de", "url": "https://geizhals.de/corsair-vengeance-rgb-weiss-dimm-kit-32gb-cmh32gx5m2b6000c30w-a3000831.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-04T09:05:48Z"},
       "notified": {"price": 599.0, "at": "2026-10-22T08:49:29Z", "kinds": ["drop"]},
       "history": [
         ["2026-10-01T10:26:36Z", 599.0, "geizhals"],
@@ -894,7 +896,7 @@
       ]
     },
     "ssd-wd-black-sn7100-2tb": {
-      "current": {"price": 359.0, "merchant": "notebooksbilliger.de", "url": "https://geizhals.de/western-digital-wd-black-sn7100-nvme-ssd-2tb-wds200t4x0e-00cja0-a3372712.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-03T16:45:27Z"},
+      "current": {"price": 334.9, "merchant": "alza.de", "url": "https://www.billiger.de/products/5154842711-western-digital-wd-black-sn7100-nvme-m-2-2280-ssd-2-tb", "source": "billiger", "availability": "unknown", "since": "2026-12-04T09:05:48Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 271.9, "geizhals"],
@@ -996,7 +998,8 @@
         ["2026-11-16T18:46:23Z", 315.9, "geizhals"],
         ["2026-12-01T16:25:16Z", 359.0, "geizhals"],
         ["2026-12-02T14:00:23Z", 334.9, "billiger"],
-        ["2026-12-03T16:45:27Z", 359.0, "geizhals"]
+        ["2026-12-03T16:45:27Z", 359.0, "geizhals"],
+        ["2026-12-04T09:05:48Z", 334.9, "billiger"]
       ]
     },
     "ssd-wd-black-sn850x-2tb": {
