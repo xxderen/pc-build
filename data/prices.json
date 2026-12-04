@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T09:05:48Z",
+  "updated_at": "2026-12-04T18:14:18Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-11-13T11:22:40Z"},
@@ -13,8 +13,8 @@
       ]
     },
     "board-b850-aorus-elite-wifi7-ice": {
-      "current": {"price": 183.44, "merchant": "Amazon.de", "url": "https://geizhals.de/gigabyte-b850-aorus-elite-wifi7-ice-a3380369.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-03T16:45:27Z"},
-      "notified": {"price": 180.93, "at": "2026-11-29T11:29:08Z", "kinds": ["drop"]},
+      "current": {"price": 171.0, "merchant": "neon24.de", "url": "https://geizhals.de/gigabyte-b850-aorus-elite-wifi7-ice-a3380369.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-04T18:14:18Z"},
+      "notified": {"price": 171.0, "at": "2026-12-04T18:14:18Z", "kinds": ["drop"]},
       "history": [
         ["2026-10-01T10:26:36Z", 187.4, "geizhals"],
         ["2026-10-06T02:41:07Z", 162.0, "geizhals"],
@@ -46,11 +46,12 @@
         ["2026-12-01T00:13:58Z", 180.93, "geizhals"],
         ["2026-12-01T16:25:16Z", 182.26, "geizhals"],
         ["2026-12-02T14:00:23Z", 183.26, "geizhals"],
-        ["2026-12-03T16:45:27Z", 183.44, "geizhals"]
+        ["2026-12-03T16:45:27Z", 183.44, "geizhals"],
+        ["2026-12-04T18:14:18Z", 171.0, "geizhals"]
       ]
     },
     "case-lb600dx-white": {
-      "current": {"price": 102.61, "merchant": "Mindfactory", "url": "https://geizhals.de/be-quiet-light-base-600-dx-white-bgw66-a3316851.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-04T09:05:48Z"},
+      "current": {"price": 102.57, "merchant": "Mindfactory", "url": "https://geizhals.de/be-quiet-light-base-600-dx-white-bgw66-a3316851.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-04T18:14:18Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 99.89, "geizhals"],
@@ -109,11 +110,12 @@
         ["2026-11-16T18:46:23Z", 96.89, "geizhals"],
         ["2026-11-18T10:29:20Z", 96.84, "geizhals"],
         ["2026-11-18T18:59:30Z", 102.63, "geizhals"],
-        ["2026-12-04T09:05:48Z", 102.61, "geizhals"]
+        ["2026-12-04T09:05:48Z", 102.61, "geizhals"],
+        ["2026-12-04T18:14:18Z", 102.57, "geizhals"]
       ]
     },
     "cover-aurora-learn-24pin-white": {
-      "current": {"price": 42.85, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527548729", "source": "shopify", "availability": "in_stock", "since": "2026-12-03T16:45:27Z"},
+      "current": {"price": 42.96, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527548729", "source": "shopify", "availability": "in_stock", "since": "2026-12-04T18:14:18Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 40.86, "shopify"],
@@ -161,11 +163,12 @@
         ["2026-11-27T23:12:52Z", 42.35, "shopify"],
         ["2026-12-01T00:13:58Z", 42.59, "shopify"],
         ["2026-12-01T16:25:16Z", 42.54, "shopify"],
-        ["2026-12-03T16:45:27Z", 42.85, "shopify"]
+        ["2026-12-03T16:45:27Z", 42.85, "shopify"],
+        ["2026-12-04T18:14:18Z", 42.96, "shopify"]
       ]
     },
     "cover-aurora-learn-3x8pin-white": {
-      "current": {"price": 42.85, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527614265", "source": "shopify", "availability": "in_stock", "since": "2026-12-03T16:45:27Z"},
+      "current": {"price": 42.96, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527614265", "source": "shopify", "availability": "in_stock", "since": "2026-12-04T18:14:18Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 40.86, "shopify"],
@@ -213,7 +216,8 @@
         ["2026-11-27T23:12:52Z", 42.35, "shopify"],
         ["2026-12-01T00:13:58Z", 42.59, "shopify"],
         ["2026-12-01T16:25:16Z", 42.54, "shopify"],
-        ["2026-12-03T16:45:27Z", 42.85, "shopify"]
+        ["2026-12-03T16:45:27Z", 42.85, "shopify"],
+        ["2026-12-04T18:14:18Z", 42.96, "shopify"]
       ]
     },
     "cpu-9800x3d": {
@@ -285,7 +289,7 @@
       ]
     },
     "fan-matrix-pro-120-white-forward": {
-      "current": {"price": 20.87, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644160313", "source": "shopify", "availability": "in_stock", "since": "2026-12-03T16:45:27Z"},
+      "current": {"price": 20.92, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644160313", "source": "shopify", "availability": "in_stock", "since": "2026-12-04T18:14:18Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 19.9, "shopify"],
@@ -328,11 +332,12 @@
         ["2026-11-27T23:12:52Z", 20.62, "shopify"],
         ["2026-12-01T00:13:58Z", 20.74, "shopify"],
         ["2026-12-01T16:25:16Z", 20.72, "shopify"],
-        ["2026-12-03T16:45:27Z", 20.87, "shopify"]
+        ["2026-12-03T16:45:27Z", 20.87, "shopify"],
+        ["2026-12-04T18:14:18Z", 20.92, "shopify"]
       ]
     },
     "fan-matrix-pro-120-white-reverse": {
-      "current": {"price": 20.87, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644193081", "source": "shopify", "availability": "in_stock", "since": "2026-12-03T16:45:27Z"},
+      "current": {"price": 20.92, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644193081", "source": "shopify", "availability": "in_stock", "since": "2026-12-04T18:14:18Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 19.9, "shopify"],
@@ -378,7 +383,8 @@
         ["2026-11-27T23:12:52Z", 20.62, "shopify"],
         ["2026-12-01T00:13:58Z", 20.74, "shopify"],
         ["2026-12-01T16:25:16Z", 20.72, "shopify"],
-        ["2026-12-03T16:45:27Z", 20.87, "shopify"]
+        ["2026-12-03T16:45:27Z", 20.87, "shopify"],
+        ["2026-12-04T18:14:18Z", 20.92, "shopify"]
       ]
     },
     "gpu-asus-tuf-5070ti-btf-oc-white": {
@@ -767,8 +773,8 @@
       ]
     },
     "ram-vengeance-rgb-white-c30w": {
-      "current": {"price": 619.0, "merchant": "Amazon.de", "url": "https://geizhals.de/corsair-vengeance-rgb-weiss-dimm-kit-32gb-cmh32gx5m2b6000c30w-a3000831.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-04T09:05:48Z"},
-      "notified": {"price": 599.0, "at": "2026-10-22T08:49:29Z", "kinds": ["drop"]},
+      "current": {"price": 704.99, "merchant": "Amazon.de", "url": "https://geizhals.de/corsair-vengeance-rgb-weiss-dimm-kit-32gb-cmh32gx5m2b6000c30w-a3000831.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-04T18:14:18Z"},
+      "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 599.0, "geizhals"],
         ["2026-10-05T22:49:57Z", 429.99, "geizhals"],
@@ -779,7 +785,8 @@
         ["2026-10-22T08:49:29Z", 599.0, "geizhals"],
         ["2026-11-17T10:57:27Z", 619.0, "geizhals"],
         ["2026-11-18T18:59:30Z", 614.99, "geizhals"],
-        ["2026-11-22T15:31:32Z", 619.0, "geizhals"]
+        ["2026-11-22T15:31:32Z", 619.0, "geizhals"],
+        ["2026-12-04T18:14:18Z", 704.99, "geizhals"]
       ]
     },
     "ram-vengeance-rgb-white-z30w": {
@@ -896,7 +903,7 @@
       ]
     },
     "ssd-wd-black-sn7100-2tb": {
-      "current": {"price": 334.9, "merchant": "alza.de", "url": "https://www.billiger.de/products/5154842711-western-digital-wd-black-sn7100-nvme-m-2-2280-ssd-2-tb", "source": "billiger", "availability": "unknown", "since": "2026-12-04T09:05:48Z"},
+      "current": {"price": 359.0, "merchant": "notebooksbilliger", "url": "https://www.billiger.de/products/5154842711-western-digital-wd-black-sn7100-nvme-m-2-2280-ssd-2-tb", "source": "billiger", "availability": "unknown", "since": "2026-12-04T18:14:18Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 271.9, "geizhals"],
@@ -999,7 +1006,8 @@
         ["2026-12-01T16:25:16Z", 359.0, "geizhals"],
         ["2026-12-02T14:00:23Z", 334.9, "billiger"],
         ["2026-12-03T16:45:27Z", 359.0, "geizhals"],
-        ["2026-12-04T09:05:48Z", 334.9, "billiger"]
+        ["2026-12-04T09:05:48Z", 334.9, "billiger"],
+        ["2026-12-04T18:14:18Z", 359.0, "billiger"]
       ]
     },
     "ssd-wd-black-sn850x-2tb": {
