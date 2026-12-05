@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-04T18:14:18Z",
+  "updated_at": "2026-12-05T01:11:34Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-11-13T11:22:40Z"},
@@ -13,8 +13,8 @@
       ]
     },
     "board-b850-aorus-elite-wifi7-ice": {
-      "current": {"price": 171.0, "merchant": "neon24.de", "url": "https://geizhals.de/gigabyte-b850-aorus-elite-wifi7-ice-a3380369.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-04T18:14:18Z"},
-      "notified": {"price": 171.0, "at": "2026-12-04T18:14:18Z", "kinds": ["drop"]},
+      "current": {"price": 183.44, "merchant": "Amazon.de", "url": "https://geizhals.de/gigabyte-b850-aorus-elite-wifi7-ice-a3380369.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-05T01:11:34Z"},
+      "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 187.4, "geizhals"],
         ["2026-10-06T02:41:07Z", 162.0, "geizhals"],
@@ -47,11 +47,12 @@
         ["2026-12-01T16:25:16Z", 182.26, "geizhals"],
         ["2026-12-02T14:00:23Z", 183.26, "geizhals"],
         ["2026-12-03T16:45:27Z", 183.44, "geizhals"],
-        ["2026-12-04T18:14:18Z", 171.0, "geizhals"]
+        ["2026-12-04T18:14:18Z", 171.0, "geizhals"],
+        ["2026-12-05T01:11:34Z", 183.44, "geizhals"]
       ]
     },
     "case-lb600dx-white": {
-      "current": {"price": 102.57, "merchant": "Mindfactory", "url": "https://geizhals.de/be-quiet-light-base-600-dx-white-bgw66-a3316851.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-04T18:14:18Z"},
+      "current": {"price": 102.54, "merchant": "Mindfactory", "url": "https://geizhals.de/be-quiet-light-base-600-dx-white-bgw66-a3316851.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-05T01:11:34Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 99.89, "geizhals"],
@@ -111,7 +112,8 @@
         ["2026-11-18T10:29:20Z", 96.84, "geizhals"],
         ["2026-11-18T18:59:30Z", 102.63, "geizhals"],
         ["2026-12-04T09:05:48Z", 102.61, "geizhals"],
-        ["2026-12-04T18:14:18Z", 102.57, "geizhals"]
+        ["2026-12-04T18:14:18Z", 102.57, "geizhals"],
+        ["2026-12-05T01:11:34Z", 102.54, "geizhals"]
       ]
     },
     "cover-aurora-learn-24pin-white": {
