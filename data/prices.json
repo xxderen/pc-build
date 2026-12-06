@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T00:45:53Z",
+  "updated_at": "2026-12-06T08:31:41Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-11-13T11:22:40Z"},
@@ -13,7 +13,7 @@
       ]
     },
     "board-b850-aorus-elite-wifi7-ice": {
-      "current": {"price": 187.58, "merchant": "notebooksbilliger.de", "url": "https://geizhals.de/gigabyte-b850-aorus-elite-wifi7-ice-a3380369.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-06T00:45:53Z"},
+      "current": {"price": 189.0, "merchant": "Steinhoff-Trading", "url": "https://geizhals.de/gigabyte-b850-aorus-elite-wifi7-ice-a3380369.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-06T08:31:41Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 187.4, "geizhals"],
@@ -49,7 +49,8 @@
         ["2026-12-03T16:45:27Z", 183.44, "geizhals"],
         ["2026-12-04T18:14:18Z", 171.0, "geizhals"],
         ["2026-12-05T01:11:34Z", 183.44, "geizhals"],
-        ["2026-12-05T18:37:08Z", 187.58, "geizhals"]
+        ["2026-12-05T18:37:08Z", 187.58, "geizhals"],
+        ["2026-12-06T08:31:41Z", 189.0, "geizhals"]
       ]
     },
     "case-lb600dx-white": {
@@ -577,7 +578,7 @@
       "history": []
     },
     "gpu-zotac-solid-core-oc-white": {
-      "current": {"price": 1569.99, "merchant": "ARLT Computer", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-04T09:05:48Z"},
+      "current": {"price": 1549.0, "merchant": "galaxus", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-06T08:31:41Z"},
       "notified": {"price": 1525.79, "at": "2026-12-03T16:45:27Z", "kinds": ["drop"]},
       "history": [
         ["2026-10-04T09:20:23Z", 1161.49, "geizhals"],
@@ -587,7 +588,8 @@
         ["2026-11-27T23:12:52Z", 1569.99, "geizhals"],
         ["2026-12-02T14:00:23Z", 1547.67, "geizhals"],
         ["2026-12-03T16:45:27Z", 1525.79, "geizhals"],
-        ["2026-12-04T09:05:48Z", 1569.99, "geizhals"]
+        ["2026-12-04T09:05:48Z", 1569.99, "geizhals"],
+        ["2026-12-06T08:31:41Z", 1549.0, "geizhals"]
       ]
     },
     "hub-asiahorse-umbra": {
@@ -912,7 +914,7 @@
       ]
     },
     "ssd-wd-black-sn7100-2tb": {
-      "current": {"price": 359.0, "merchant": "notebooksbilliger.de", "url": "https://geizhals.de/western-digital-wd-black-sn7100-nvme-ssd-2tb-wds200t4x0e-00cja0-a3372712.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-05T18:37:08Z"},
+      "current": {"price": 359.0, "merchant": "notebooksbilliger", "url": "https://www.billiger.de/products/5154842711-western-digital-wd-black-sn7100-nvme-m-2-2280-ssd-2-tb", "source": "billiger", "availability": "unknown", "since": "2026-12-06T08:31:41Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 271.9, "geizhals"],
@@ -1017,7 +1019,8 @@
         ["2026-12-03T16:45:27Z", 359.0, "geizhals"],
         ["2026-12-04T09:05:48Z", 334.9, "billiger"],
         ["2026-12-04T18:14:18Z", 359.0, "billiger"],
-        ["2026-12-05T18:37:08Z", 359.0, "geizhals"]
+        ["2026-12-05T18:37:08Z", 359.0, "geizhals"],
+        ["2026-12-06T08:31:41Z", 359.0, "billiger"]
       ]
     },
     "ssd-wd-black-sn850x-2tb": {
