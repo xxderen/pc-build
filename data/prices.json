@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-06T17:38:48Z",
+  "updated_at": "2026-12-07T06:12:52Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-11-13T11:22:40Z"},
@@ -13,7 +13,7 @@
       ]
     },
     "board-b850-aorus-elite-wifi7-ice": {
-      "current": {"price": 189.0, "merchant": "Steinhoff-Trading", "url": "https://geizhals.de/gigabyte-b850-aorus-elite-wifi7-ice-a3380369.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-06T08:31:41Z"},
+      "current": {"price": 189.76, "merchant": "galaxus", "url": "https://geizhals.de/gigabyte-b850-aorus-elite-wifi7-ice-a3380369.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-07T06:12:52Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 187.4, "geizhals"],
@@ -50,7 +50,8 @@
         ["2026-12-04T18:14:18Z", 171.0, "geizhals"],
         ["2026-12-05T01:11:34Z", 183.44, "geizhals"],
         ["2026-12-05T18:37:08Z", 187.58, "geizhals"],
-        ["2026-12-06T08:31:41Z", 189.0, "geizhals"]
+        ["2026-12-06T08:31:41Z", 189.0, "geizhals"],
+        ["2026-12-07T06:12:52Z", 189.76, "geizhals"]
       ]
     },
     "case-lb600dx-white": {
@@ -228,7 +229,7 @@
       ]
     },
     "cpu-9800x3d": {
-      "current": {"price": 384.0, "merchant": "computeruniverse.net", "url": "https://www.billiger.de/products/5107733300-amd-ryzen-7-9800x3d-4-70-5-20-ghz-boxed-ohne-kuehler-100-100001084wof", "source": "billiger", "availability": "unknown", "since": "2026-12-06T17:38:48Z"},
+      "current": {"price": 379.0, "merchant": "Mindfactory", "url": "https://geizhals.de/amd-ryzen-7-9800x3d-100-100001084wof-a3336051.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-07T06:12:52Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 389.0, "geizhals"],
@@ -293,7 +294,8 @@
         ["2026-11-30T11:02:12Z", 363.0, "geizhals"],
         ["2026-12-01T00:13:58Z", 367.0, "geizhals"],
         ["2026-12-01T16:25:16Z", 365.9, "geizhals"],
-        ["2026-12-06T17:38:48Z", 384.0, "billiger"]
+        ["2026-12-06T17:38:48Z", 384.0, "billiger"],
+        ["2026-12-07T06:12:52Z", 379.0, "geizhals"]
       ]
     },
     "fan-matrix-pro-120-white-forward": {
@@ -579,7 +581,7 @@
       "history": []
     },
     "gpu-zotac-solid-core-oc-white": {
-      "current": {"price": 1549.0, "merchant": "galaxus", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-06T08:31:41Z"},
+      "current": {"price": 1569.99, "merchant": "ARLT Computer", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-07T06:12:52Z"},
       "notified": {"price": 1525.79, "at": "2026-12-03T16:45:27Z", "kinds": ["drop"]},
       "history": [
         ["2026-10-04T09:20:23Z", 1161.49, "geizhals"],
@@ -590,16 +592,18 @@
         ["2026-12-02T14:00:23Z", 1547.67, "geizhals"],
         ["2026-12-03T16:45:27Z", 1525.79, "geizhals"],
         ["2026-12-04T09:05:48Z", 1569.99, "geizhals"],
-        ["2026-12-06T08:31:41Z", 1549.0, "geizhals"]
+        ["2026-12-06T08:31:41Z", 1549.0, "geizhals"],
+        ["2026-12-07T06:12:52Z", 1569.99, "geizhals"]
       ]
     },
     "hub-asiahorse-umbra": {
-      "current": {"price": 32.99, "merchant": "ASIAHORSE", "url": "https://geizhals.de/asiahorse-umbra-cl-o051-pl00bl-a-a3795797.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-10-30T00:05:22Z"},
+      "current": {"price": 52.99, "merchant": "meindealplatz", "url": "https://geizhals.de/asiahorse-umbra-cl-o051-pl00bl-a-a3795797.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-07T06:12:52Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 29.99, "geizhals"],
         ["2026-10-15T12:30:58Z", 25.49, "geizhals"],
-        ["2026-10-30T00:05:22Z", 32.99, "geizhals"]
+        ["2026-10-30T00:05:22Z", 32.99, "geizhals"],
+        ["2026-12-07T06:12:52Z", 52.99, "geizhals"]
       ]
     },
     "mon-asus-rog-strix-xg27aqdmg": {
@@ -652,7 +656,7 @@
       ]
     },
     "mon-gigabyte-mo27q28gr": {
-      "current": {"price": 479.99, "merchant": "x-kom", "url": "https://geizhals.de/gigabyte-mo27q28gr-a3779801.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-06T00:45:53Z"},
+      "current": {"price": 503.9, "merchant": "computeruniverse.net", "url": "https://geizhals.de/gigabyte-mo27q28gr-a3779801.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-07T06:12:52Z"},
       "notified": {"price": 479.99, "at": "2026-12-06T00:45:53Z", "kinds": ["drop"]},
       "history": [
         ["2026-10-01T10:26:36Z", 511.13, "geizhals"],
@@ -683,7 +687,8 @@
         ["2026-11-30T01:47:32Z", 506.85, "geizhals"],
         ["2026-11-30T11:02:12Z", 498.85, "geizhals"],
         ["2026-12-01T16:25:16Z", 509.0, "geizhals"],
-        ["2026-12-06T00:45:53Z", 479.99, "geizhals"]
+        ["2026-12-06T00:45:53Z", 479.99, "geizhals"],
+        ["2026-12-07T06:12:52Z", 503.9, "geizhals"]
       ]
     },
     "mon-msi-mag-272qp-qd-oled-x24": {
@@ -785,7 +790,7 @@
       ]
     },
     "ram-vengeance-rgb-white-c30w": {
-      "current": {"price": 704.99, "merchant": "amazon.de", "url": "https://www.billiger.de/products/4560508961-corsair-vengeance-rgb-ddr5-6000-32gb-kit-2x16gb-cl30-weiss-cmh32gx5m2b6000c30w", "source": "billiger", "availability": "unknown", "since": "2026-12-06T17:38:48Z"},
+      "current": {"price": 704.99, "merchant": "Amazon.de", "url": "https://geizhals.de/corsair-vengeance-rgb-weiss-dimm-kit-32gb-cmh32gx5m2b6000c30w-a3000831.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-07T06:12:52Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 599.0, "geizhals"],
@@ -799,7 +804,8 @@
         ["2026-11-18T18:59:30Z", 614.99, "geizhals"],
         ["2026-11-22T15:31:32Z", 619.0, "geizhals"],
         ["2026-12-04T18:14:18Z", 704.99, "geizhals"],
-        ["2026-12-06T17:38:48Z", 704.99, "billiger"]
+        ["2026-12-06T17:38:48Z", 704.99, "billiger"],
+        ["2026-12-07T06:12:52Z", 704.99, "geizhals"]
       ]
     },
     "ram-vengeance-rgb-white-z30w": {
@@ -916,7 +922,7 @@
       ]
     },
     "ssd-wd-black-sn7100-2tb": {
-      "current": {"price": 359.0, "merchant": "notebooksbilliger", "url": "https://www.billiger.de/products/5154842711-western-digital-wd-black-sn7100-nvme-m-2-2280-ssd-2-tb", "source": "billiger", "availability": "unknown", "since": "2026-12-06T08:31:41Z"},
+      "current": {"price": 359.0, "merchant": "notebooksbilliger.de", "url": "https://geizhals.de/western-digital-wd-black-sn7100-nvme-ssd-2tb-wds200t4x0e-00cja0-a3372712.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-07T06:12:52Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 271.9, "geizhals"],
@@ -1022,7 +1028,8 @@
         ["2026-12-04T09:05:48Z", 334.9, "billiger"],
         ["2026-12-04T18:14:18Z", 359.0, "billiger"],
         ["2026-12-05T18:37:08Z", 359.0, "geizhals"],
-        ["2026-12-06T08:31:41Z", 359.0, "billiger"]
+        ["2026-12-06T08:31:41Z", 359.0, "billiger"],
+        ["2026-12-07T06:12:52Z", 359.0, "geizhals"]
       ]
     },
     "ssd-wd-black-sn850x-2tb": {
