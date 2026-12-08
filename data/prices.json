@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-07T20:01:46Z",
+  "updated_at": "2026-12-08T06:49:37Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-11-13T11:22:40Z"},
@@ -55,7 +55,7 @@
       ]
     },
     "case-lb600dx-white": {
-      "current": {"price": 102.37, "merchant": "Mindfactory", "url": "https://geizhals.de/be-quiet-light-base-600-dx-white-bgw66-a3316851.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-07T20:01:46Z"},
+      "current": {"price": 102.33, "merchant": "Mindfactory", "url": "https://geizhals.de/be-quiet-light-base-600-dx-white-bgw66-a3316851.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-08T06:49:37Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 99.89, "geizhals"],
@@ -120,7 +120,8 @@
         ["2026-12-05T09:30:54Z", 102.51, "geizhals"],
         ["2026-12-05T18:37:08Z", 102.46, "geizhals"],
         ["2026-12-06T00:45:53Z", 102.43, "geizhals"],
-        ["2026-12-07T20:01:46Z", 102.37, "geizhals"]
+        ["2026-12-07T20:01:46Z", 102.37, "geizhals"],
+        ["2026-12-08T06:49:37Z", 102.33, "geizhals"]
       ]
     },
     "cover-aurora-learn-24pin-white": {
@@ -586,8 +587,8 @@
       "history": []
     },
     "gpu-zotac-solid-core-oc-white": {
-      "current": {"price": 1468.2, "merchant": "galaxus", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-07T20:01:46Z"},
-      "notified": {"price": 1468.2, "at": "2026-12-07T20:01:46Z", "kinds": ["drop"]},
+      "current": {"price": 1569.99, "merchant": "ARLT Computer", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-08T06:49:37Z"},
+      "notified": null,
       "history": [
         ["2026-10-04T09:20:23Z", 1161.49, "geizhals"],
         ["2026-11-26T22:47:39Z", 1670.66, "geizhals"],
@@ -599,18 +600,20 @@
         ["2026-12-04T09:05:48Z", 1569.99, "geizhals"],
         ["2026-12-06T08:31:41Z", 1549.0, "geizhals"],
         ["2026-12-07T06:12:52Z", 1569.99, "geizhals"],
-        ["2026-12-07T20:01:46Z", 1468.2, "geizhals"]
+        ["2026-12-07T20:01:46Z", 1468.2, "geizhals"],
+        ["2026-12-08T06:49:37Z", 1569.99, "geizhals"]
       ]
     },
     "hub-asiahorse-umbra": {
-      "current": {"price": 32.99, "merchant": "ASIAHORSE", "url": "https://geizhals.de/asiahorse-umbra-cl-o051-pl00bl-a-a3795797.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-07T20:01:46Z"},
-      "notified": {"price": 32.99, "at": "2026-12-07T20:01:46Z", "kinds": ["drop"]},
+      "current": {"price": 52.99, "merchant": "meindealplatz", "url": "https://geizhals.de/asiahorse-umbra-cl-o051-pl00bl-a-a3795797.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-08T06:49:37Z"},
+      "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 29.99, "geizhals"],
         ["2026-10-15T12:30:58Z", 25.49, "geizhals"],
         ["2026-10-30T00:05:22Z", 32.99, "geizhals"],
         ["2026-12-07T06:12:52Z", 52.99, "geizhals"],
-        ["2026-12-07T20:01:46Z", 32.99, "geizhals"]
+        ["2026-12-07T20:01:46Z", 32.99, "geizhals"],
+        ["2026-12-08T06:49:37Z", 52.99, "geizhals"]
       ]
     },
     "mon-asus-rog-strix-xg27aqdmg": {
@@ -635,7 +638,7 @@
       ]
     },
     "mon-asus-rog-strix-xg27aqdmgr-gen2": {
-      "current": {"price": 429.99, "merchant": "x-kom", "url": "https://geizhals.de/asus-rog-strix-oled-xg27aqdmg-gen2-xg27aqdmgr-90lm0cc0-b01171-a3610427.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-01T16:25:16Z"},
+      "current": {"price": 419.0, "merchant": "mediamarkt-peine", "url": "https://geizhals.de/asus-rog-strix-oled-xg27aqdmg-gen2-xg27aqdmgr-90lm0cc0-b01171-a3610427.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-08T06:49:37Z"},
       "notified": {"price": 418.99, "at": "2026-11-30T01:47:32Z", "kinds": ["drop"]},
       "history": [
         ["2026-10-01T10:26:36Z", 436.99, "geizhals"],
@@ -659,7 +662,8 @@
         ["2026-11-22T07:15:18Z", 447.0, "geizhals"],
         ["2026-11-22T21:31:27Z", 449.99, "geizhals"],
         ["2026-11-30T01:47:32Z", 418.99, "geizhals"],
-        ["2026-12-01T16:25:16Z", 429.99, "geizhals"]
+        ["2026-12-01T16:25:16Z", 429.99, "geizhals"],
+        ["2026-12-08T06:49:37Z", 419.0, "geizhals"]
       ]
     },
     "mon-gigabyte-mo27q28gr": {
@@ -764,7 +768,7 @@
       ]
     },
     "paste-mx6-2g": {
-      "current": {"price": 9.0, "merchant": "pc-parts-people", "url": "https://geizhals.de/arctic-mx-6-actcp00079a-a2841235.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-11-30T11:02:12Z"},
+      "current": {"price": 8.8, "merchant": "MADI HEALTH", "url": "https://geizhals.de/arctic-mx-6-actcp00079a-a2841235.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-08T06:49:37Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 3.11, "geizhals"],
@@ -775,7 +779,8 @@
         ["2026-11-11T17:42:08Z", 6.44, "geizhals"],
         ["2026-11-13T18:39:02Z", 7.79, "geizhals"],
         ["2026-11-24T18:37:34Z", 7.89, "geizhals"],
-        ["2026-11-30T11:02:12Z", 9.0, "geizhals"]
+        ["2026-11-30T11:02:12Z", 9.0, "geizhals"],
+        ["2026-12-08T06:49:37Z", 8.8, "geizhals"]
       ]
     },
     "psu-rm1000e-white": {
@@ -905,8 +910,8 @@
       ]
     },
     "ssd-samsung-990-evo-plus-2tb": {
-      "current": {"price": 299.95, "merchant": "Pollin Electronic", "url": "https://geizhals.de/samsung-ssd-990-evo-plus-2tb-mz-v9s2t0bw-mz-v9s2t0b-a3316843.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-07T20:01:46Z"},
-      "notified": {"price": 299.95, "at": "2026-12-07T20:01:46Z", "kinds": ["drop", "deal"]},
+      "current": {"price": 349.9, "merchant": "computeruniverse.net", "url": "https://geizhals.de/samsung-ssd-990-evo-plus-2tb-mz-v9s2t0bw-mz-v9s2t0b-a3316843.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-08T06:49:37Z"},
+      "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 299.0, "geizhals"],
         ["2026-10-07T06:50:42Z", 307.99, "geizhals"],
@@ -928,7 +933,8 @@
         ["2026-11-22T07:15:18Z", 346.89, "geizhals"],
         ["2026-11-30T01:47:32Z", 351.89, "geizhals"],
         ["2026-12-01T16:25:16Z", 349.9, "geizhals"],
-        ["2026-12-07T20:01:46Z", 299.95, "geizhals"]
+        ["2026-12-07T20:01:46Z", 299.95, "geizhals"],
+        ["2026-12-08T06:49:37Z", 349.9, "geizhals"]
       ]
     },
     "ssd-wd-black-sn7100-2tb": {
