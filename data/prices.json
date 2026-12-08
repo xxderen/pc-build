@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-08T06:49:37Z",
+  "updated_at": "2026-12-08T19:18:03Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-11-13T11:22:40Z"},
@@ -13,8 +13,8 @@
       ]
     },
     "board-b850-aorus-elite-wifi7-ice": {
-      "current": {"price": 189.76, "merchant": "notebooksbilliger.de", "url": "https://geizhals.de/gigabyte-b850-aorus-elite-wifi7-ice-a3380369.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-07T20:01:46Z"},
-      "notified": null,
+      "current": {"price": 185.24, "merchant": "voelkner.de", "url": "https://geizhals.de/gigabyte-b850-aorus-elite-wifi7-ice-a3380369.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-08T19:18:03Z"},
+      "notified": {"price": 185.24, "at": "2026-12-08T19:18:03Z", "kinds": ["drop"]},
       "history": [
         ["2026-10-01T10:26:36Z", 187.4, "geizhals"],
         ["2026-10-06T02:41:07Z", 162.0, "geizhals"],
@@ -51,11 +51,12 @@
         ["2026-12-05T01:11:34Z", 183.44, "geizhals"],
         ["2026-12-05T18:37:08Z", 187.58, "geizhals"],
         ["2026-12-06T08:31:41Z", 189.0, "geizhals"],
-        ["2026-12-07T06:12:52Z", 189.76, "geizhals"]
+        ["2026-12-07T06:12:52Z", 189.76, "geizhals"],
+        ["2026-12-08T19:18:03Z", 185.24, "geizhals"]
       ]
     },
     "case-lb600dx-white": {
-      "current": {"price": 102.33, "merchant": "Mindfactory", "url": "https://geizhals.de/be-quiet-light-base-600-dx-white-bgw66-a3316851.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-08T06:49:37Z"},
+      "current": {"price": 102.26, "merchant": "Mindfactory", "url": "https://geizhals.de/be-quiet-light-base-600-dx-white-bgw66-a3316851.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-08T19:18:03Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 99.89, "geizhals"],
@@ -121,11 +122,12 @@
         ["2026-12-05T18:37:08Z", 102.46, "geizhals"],
         ["2026-12-06T00:45:53Z", 102.43, "geizhals"],
         ["2026-12-07T20:01:46Z", 102.37, "geizhals"],
-        ["2026-12-08T06:49:37Z", 102.33, "geizhals"]
+        ["2026-12-08T06:49:37Z", 102.33, "geizhals"],
+        ["2026-12-08T19:18:03Z", 102.26, "geizhals"]
       ]
     },
     "cover-aurora-learn-24pin-white": {
-      "current": {"price": 42.7, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527548729", "source": "shopify", "availability": "in_stock", "since": "2026-12-07T20:01:46Z"},
+      "current": {"price": 42.78, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527548729", "source": "shopify", "availability": "in_stock", "since": "2026-12-08T19:18:03Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 40.86, "shopify"],
@@ -175,11 +177,12 @@
         ["2026-12-01T16:25:16Z", 42.54, "shopify"],
         ["2026-12-03T16:45:27Z", 42.85, "shopify"],
         ["2026-12-04T18:14:18Z", 42.96, "shopify"],
-        ["2026-12-07T20:01:46Z", 42.7, "shopify"]
+        ["2026-12-07T20:01:46Z", 42.7, "shopify"],
+        ["2026-12-08T19:18:03Z", 42.78, "shopify"]
       ]
     },
     "cover-aurora-learn-3x8pin-white": {
-      "current": {"price": 42.7, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527614265", "source": "shopify", "availability": "in_stock", "since": "2026-12-07T20:01:46Z"},
+      "current": {"price": 42.78, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527614265", "source": "shopify", "availability": "in_stock", "since": "2026-12-08T19:18:03Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 40.86, "shopify"],
@@ -229,11 +232,12 @@
         ["2026-12-01T16:25:16Z", 42.54, "shopify"],
         ["2026-12-03T16:45:27Z", 42.85, "shopify"],
         ["2026-12-04T18:14:18Z", 42.96, "shopify"],
-        ["2026-12-07T20:01:46Z", 42.7, "shopify"]
+        ["2026-12-07T20:01:46Z", 42.7, "shopify"],
+        ["2026-12-08T19:18:03Z", 42.78, "shopify"]
       ]
     },
     "cpu-9800x3d": {
-      "current": {"price": 379.0, "merchant": "Mindfactory", "url": "https://geizhals.de/amd-ryzen-7-9800x3d-100-100001084wof-a3336051.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-07T06:12:52Z"},
+      "current": {"price": 378.9, "merchant": "computeruniverse.net", "url": "https://geizhals.de/amd-ryzen-7-9800x3d-100-100001084wof-a3336051.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-08T19:18:03Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 389.0, "geizhals"],
@@ -299,11 +303,12 @@
         ["2026-12-01T00:13:58Z", 367.0, "geizhals"],
         ["2026-12-01T16:25:16Z", 365.9, "geizhals"],
         ["2026-12-06T17:38:48Z", 384.0, "billiger"],
-        ["2026-12-07T06:12:52Z", 379.0, "geizhals"]
+        ["2026-12-07T06:12:52Z", 379.0, "geizhals"],
+        ["2026-12-08T19:18:03Z", 378.9, "geizhals"]
       ]
     },
     "fan-matrix-pro-120-white-forward": {
-      "current": {"price": 20.8, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644160313", "source": "shopify", "availability": "in_stock", "since": "2026-12-07T20:01:46Z"},
+      "current": {"price": 20.84, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644160313", "source": "shopify", "availability": "in_stock", "since": "2026-12-08T19:18:03Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 19.9, "shopify"],
@@ -348,11 +353,12 @@
         ["2026-12-01T16:25:16Z", 20.72, "shopify"],
         ["2026-12-03T16:45:27Z", 20.87, "shopify"],
         ["2026-12-04T18:14:18Z", 20.92, "shopify"],
-        ["2026-12-07T20:01:46Z", 20.8, "shopify"]
+        ["2026-12-07T20:01:46Z", 20.8, "shopify"],
+        ["2026-12-08T19:18:03Z", 20.84, "shopify"]
       ]
     },
     "fan-matrix-pro-120-white-reverse": {
-      "current": {"price": 20.8, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644193081", "source": "shopify", "availability": "in_stock", "since": "2026-12-07T20:01:46Z"},
+      "current": {"price": 20.84, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644193081", "source": "shopify", "availability": "in_stock", "since": "2026-12-08T19:18:03Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 19.9, "shopify"],
@@ -400,7 +406,8 @@
         ["2026-12-01T16:25:16Z", 20.72, "shopify"],
         ["2026-12-03T16:45:27Z", 20.87, "shopify"],
         ["2026-12-04T18:14:18Z", 20.92, "shopify"],
-        ["2026-12-07T20:01:46Z", 20.8, "shopify"]
+        ["2026-12-07T20:01:46Z", 20.8, "shopify"],
+        ["2026-12-08T19:18:03Z", 20.84, "shopify"]
       ]
     },
     "gpu-asus-tuf-5070ti-btf-oc-white": {
@@ -938,7 +945,7 @@
       ]
     },
     "ssd-wd-black-sn7100-2tb": {
-      "current": {"price": 359.0, "merchant": "notebooksbilliger.de", "url": "https://geizhals.de/western-digital-wd-black-sn7100-nvme-ssd-2tb-wds200t4x0e-00cja0-a3372712.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-07T06:12:52Z"},
+      "current": {"price": 359.0, "merchant": "notebooksbilliger", "url": "https://www.billiger.de/products/5154842711-western-digital-wd-black-sn7100-nvme-m-2-2280-ssd-2-tb", "source": "billiger", "availability": "unknown", "since": "2026-12-08T19:18:03Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 271.9, "geizhals"],
@@ -1045,7 +1052,8 @@
         ["2026-12-04T18:14:18Z", 359.0, "billiger"],
         ["2026-12-05T18:37:08Z", 359.0, "geizhals"],
         ["2026-12-06T08:31:41Z", 359.0, "billiger"],
-        ["2026-12-07T06:12:52Z", 359.0, "geizhals"]
+        ["2026-12-07T06:12:52Z", 359.0, "geizhals"],
+        ["2026-12-08T19:18:03Z", 359.0, "billiger"]
       ]
     },
     "ssd-wd-black-sn850x-2tb": {
