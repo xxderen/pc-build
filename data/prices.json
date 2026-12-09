@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-08T19:18:03Z",
+  "updated_at": "2026-12-09T04:13:52Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-11-13T11:22:40Z"},
@@ -56,7 +56,7 @@
       ]
     },
     "case-lb600dx-white": {
-      "current": {"price": 102.26, "merchant": "Mindfactory", "url": "https://geizhals.de/be-quiet-light-base-600-dx-white-bgw66-a3316851.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-08T19:18:03Z"},
+      "current": {"price": 102.22, "merchant": "Mindfactory", "url": "https://geizhals.de/be-quiet-light-base-600-dx-white-bgw66-a3316851.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-09T04:13:52Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 99.89, "geizhals"],
@@ -123,7 +123,8 @@
         ["2026-12-06T00:45:53Z", 102.43, "geizhals"],
         ["2026-12-07T20:01:46Z", 102.37, "geizhals"],
         ["2026-12-08T06:49:37Z", 102.33, "geizhals"],
-        ["2026-12-08T19:18:03Z", 102.26, "geizhals"]
+        ["2026-12-08T19:18:03Z", 102.26, "geizhals"],
+        ["2026-12-09T04:13:52Z", 102.22, "geizhals"]
       ]
     },
     "cover-aurora-learn-24pin-white": {
@@ -308,7 +309,7 @@
       ]
     },
     "fan-matrix-pro-120-white-forward": {
-      "current": {"price": 20.84, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644160313", "source": "shopify", "availability": "in_stock", "since": "2026-12-08T19:18:03Z"},
+      "current": {"price": 20.84, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644160313", "source": "shopify", "availability": "unavailable", "since": "2026-12-09T04:13:52Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 19.9, "shopify"],
@@ -775,7 +776,7 @@
       ]
     },
     "paste-mx6-2g": {
-      "current": {"price": 8.8, "merchant": "MADI HEALTH", "url": "https://geizhals.de/arctic-mx-6-actcp00079a-a2841235.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-08T06:49:37Z"},
+      "current": {"price": 8.8, "merchant": "Dealon", "url": "https://geizhals.de/arctic-mx-6-actcp00079a-a2841235.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-09T04:13:52Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 3.11, "geizhals"],
@@ -917,7 +918,7 @@
       ]
     },
     "ssd-samsung-990-evo-plus-2tb": {
-      "current": {"price": 349.9, "merchant": "computeruniverse.net", "url": "https://geizhals.de/samsung-ssd-990-evo-plus-2tb-mz-v9s2t0bw-mz-v9s2t0b-a3316843.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-08T06:49:37Z"},
+      "current": {"price": 348.99, "merchant": "Amazon.de", "url": "https://geizhals.de/samsung-ssd-990-evo-plus-2tb-mz-v9s2t0bw-mz-v9s2t0b-a3316843.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-09T04:13:52Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 299.0, "geizhals"],
@@ -941,11 +942,12 @@
         ["2026-11-30T01:47:32Z", 351.89, "geizhals"],
         ["2026-12-01T16:25:16Z", 349.9, "geizhals"],
         ["2026-12-07T20:01:46Z", 299.95, "geizhals"],
-        ["2026-12-08T06:49:37Z", 349.9, "geizhals"]
+        ["2026-12-08T06:49:37Z", 349.9, "geizhals"],
+        ["2026-12-09T04:13:52Z", 348.99, "geizhals"]
       ]
     },
     "ssd-wd-black-sn7100-2tb": {
-      "current": {"price": 359.0, "merchant": "notebooksbilliger", "url": "https://www.billiger.de/products/5154842711-western-digital-wd-black-sn7100-nvme-m-2-2280-ssd-2-tb", "source": "billiger", "availability": "unknown", "since": "2026-12-08T19:18:03Z"},
+      "current": {"price": 359.0, "merchant": "notebooksbilliger.de", "url": "https://geizhals.de/western-digital-wd-black-sn7100-nvme-ssd-2tb-wds200t4x0e-00cja0-a3372712.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-09T04:13:52Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 271.9, "geizhals"],
@@ -1053,7 +1055,8 @@
         ["2026-12-05T18:37:08Z", 359.0, "geizhals"],
         ["2026-12-06T08:31:41Z", 359.0, "billiger"],
         ["2026-12-07T06:12:52Z", 359.0, "geizhals"],
-        ["2026-12-08T19:18:03Z", 359.0, "billiger"]
+        ["2026-12-08T19:18:03Z", 359.0, "billiger"],
+        ["2026-12-09T04:13:52Z", 359.0, "geizhals"]
       ]
     },
     "ssd-wd-black-sn850x-2tb": {
