@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-10T07:48:19Z",
+  "updated_at": "2026-12-11T01:04:43Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-11-13T11:22:40Z"},
@@ -129,7 +129,7 @@
       ]
     },
     "cover-aurora-learn-24pin-white": {
-      "current": {"price": 42.65, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527548729", "source": "shopify", "availability": "in_stock", "since": "2026-12-09T18:13:24Z"},
+      "current": {"price": 42.74, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527548729", "source": "shopify", "availability": "in_stock", "since": "2026-12-11T01:04:43Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 40.86, "shopify"],
@@ -181,11 +181,12 @@
         ["2026-12-04T18:14:18Z", 42.96, "shopify"],
         ["2026-12-07T20:01:46Z", 42.7, "shopify"],
         ["2026-12-08T19:18:03Z", 42.78, "shopify"],
-        ["2026-12-09T18:13:24Z", 42.65, "shopify"]
+        ["2026-12-09T18:13:24Z", 42.65, "shopify"],
+        ["2026-12-11T01:04:43Z", 42.74, "shopify"]
       ]
     },
     "cover-aurora-learn-3x8pin-white": {
-      "current": {"price": 42.65, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527614265", "source": "shopify", "availability": "in_stock", "since": "2026-12-09T18:13:24Z"},
+      "current": {"price": 42.74, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527614265", "source": "shopify", "availability": "in_stock", "since": "2026-12-11T01:04:43Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 40.86, "shopify"],
@@ -237,7 +238,8 @@
         ["2026-12-04T18:14:18Z", 42.96, "shopify"],
         ["2026-12-07T20:01:46Z", 42.7, "shopify"],
         ["2026-12-08T19:18:03Z", 42.78, "shopify"],
-        ["2026-12-09T18:13:24Z", 42.65, "shopify"]
+        ["2026-12-09T18:13:24Z", 42.65, "shopify"],
+        ["2026-12-11T01:04:43Z", 42.74, "shopify"]
       ]
     },
     "cpu-9800x3d": {
@@ -314,7 +316,7 @@
       ]
     },
     "fan-matrix-pro-120-white-forward": {
-      "current": {"price": 20.77, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644160313", "source": "shopify", "availability": "unavailable", "since": "2026-12-09T18:13:24Z"},
+      "current": {"price": 20.82, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644160313", "source": "shopify", "availability": "unavailable", "since": "2026-12-11T01:04:43Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 19.9, "shopify"],
@@ -364,7 +366,7 @@
       ]
     },
     "fan-matrix-pro-120-white-reverse": {
-      "current": {"price": 20.77, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644193081", "source": "shopify", "availability": "in_stock", "since": "2026-12-09T18:13:24Z"},
+      "current": {"price": 20.82, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644193081", "source": "shopify", "availability": "in_stock", "since": "2026-12-11T01:04:43Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 19.9, "shopify"],
@@ -414,7 +416,8 @@
         ["2026-12-04T18:14:18Z", 20.92, "shopify"],
         ["2026-12-07T20:01:46Z", 20.8, "shopify"],
         ["2026-12-08T19:18:03Z", 20.84, "shopify"],
-        ["2026-12-09T18:13:24Z", 20.77, "shopify"]
+        ["2026-12-09T18:13:24Z", 20.77, "shopify"],
+        ["2026-12-11T01:04:43Z", 20.82, "shopify"]
       ]
     },
     "gpu-asus-tuf-5070ti-btf-oc-white": {
@@ -757,8 +760,8 @@
       ]
     },
     "paste-kryonaut-1g": {
-      "current": {"price": 7.9, "merchant": "reichelt.de", "url": "https://geizhals.de/thermal-grizzly-kryonaut-waermeleitpaste-tg-k-001-rs-a1297196.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-10T07:48:19Z"},
-      "notified": null,
+      "current": {"price": 5.9, "merchant": "Alternate", "url": "https://geizhals.de/thermal-grizzly-kryonaut-waermeleitpaste-tg-k-001-rs-a1297196.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-11T01:04:43Z"},
+      "notified": {"price": 5.9, "at": "2026-12-11T01:04:43Z", "kinds": ["drop", "deal"]},
       "history": [
         ["2026-10-01T10:26:36Z", 6.88, "geizhals"],
         ["2026-10-06T02:41:07Z", 6.37, "geizhals"],
@@ -780,7 +783,8 @@
         ["2026-11-23T22:49:05Z", 6.33, "geizhals"],
         ["2026-12-01T16:25:16Z", 6.88, "geizhals"],
         ["2026-12-09T18:13:24Z", 6.99, "geizhals"],
-        ["2026-12-10T07:48:19Z", 7.9, "geizhals"]
+        ["2026-12-10T07:48:19Z", 7.9, "geizhals"],
+        ["2026-12-11T01:04:43Z", 5.9, "geizhals"]
       ]
     },
     "paste-mx6-2g": {
