@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-13T14:07:48Z",
+  "updated_at": "2026-12-14T05:12:41Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.0, "merchant": "StarPlanet", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-11T16:52:30Z"},
@@ -14,7 +14,7 @@
       ]
     },
     "board-b850-aorus-elite-wifi7-ice": {
-      "current": {"price": 189.04, "merchant": "galaxus", "url": "https://geizhals.de/gigabyte-b850-aorus-elite-wifi7-ice-a3380369.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-13T14:07:48Z"},
+      "current": {"price": 189.04, "merchant": "notebooksbilliger.de", "url": "https://geizhals.de/gigabyte-b850-aorus-elite-wifi7-ice-a3380369.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-14T05:12:41Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 187.4, "geizhals"],
@@ -981,7 +981,7 @@
       ]
     },
     "ssd-wd-black-sn7100-2tb": {
-      "current": {"price": 398.99, "merchant": "Mindfactory", "url": "https://geizhals.de/western-digital-wd-black-sn7100-nvme-ssd-2tb-wds200t4x0e-00cja0-a3372712.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-13T14:07:48Z"},
+      "current": {"price": 383.9, "merchant": "alza.de", "url": "https://www.billiger.de/products/5154842711-western-digital-wd-black-sn7100-nvme-m-2-2280-ssd-2-tb", "source": "billiger", "availability": "unknown", "since": "2026-12-14T05:12:41Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 271.9, "geizhals"],
@@ -1093,7 +1093,8 @@
         ["2026-12-09T04:13:52Z", 359.0, "geizhals"],
         ["2026-12-09T18:13:24Z", 383.35, "billiger"],
         ["2026-12-10T07:48:19Z", 383.9, "billiger"],
-        ["2026-12-13T14:07:48Z", 398.99, "geizhals"]
+        ["2026-12-13T14:07:48Z", 398.99, "geizhals"],
+        ["2026-12-14T05:12:41Z", 383.9, "billiger"]
       ]
     },
     "ssd-wd-black-sn850x-2tb": {
