@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T07:51:44Z",
+  "updated_at": "2026-12-16T18:38:41Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-16T07:51:44Z"},
@@ -15,7 +15,7 @@
       ]
     },
     "board-b850-aorus-elite-wifi7-ice": {
-      "current": {"price": 188.91, "merchant": "Mindfactory", "url": "https://geizhals.de/gigabyte-b850-aorus-elite-wifi7-ice-a3380369.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-16T07:51:44Z"},
+      "current": {"price": 188.88, "merchant": "Mindfactory", "url": "https://geizhals.de/gigabyte-b850-aorus-elite-wifi7-ice-a3380369.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-16T18:38:41Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 187.4, "geizhals"],
@@ -61,7 +61,8 @@
         ["2026-12-13T14:07:48Z", 189.04, "geizhals"],
         ["2026-12-14T23:07:41Z", 189.0, "geizhals"],
         ["2026-12-15T16:55:12Z", 188.95, "geizhals"],
-        ["2026-12-16T07:51:44Z", 188.91, "geizhals"]
+        ["2026-12-16T07:51:44Z", 188.91, "geizhals"],
+        ["2026-12-16T18:38:41Z", 188.88, "geizhals"]
       ]
     },
     "case-lb600dx-white": {
@@ -138,7 +139,7 @@
       ]
     },
     "cover-aurora-learn-24pin-white": {
-      "current": {"price": 43.23, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527548729", "source": "shopify", "availability": "in_stock", "since": "2026-12-15T16:55:12Z"},
+      "current": {"price": 43.35, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527548729", "source": "shopify", "availability": "in_stock", "since": "2026-12-16T18:38:41Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 40.86, "shopify"],
@@ -194,11 +195,12 @@
         ["2026-12-11T01:04:43Z", 42.74, "shopify"],
         ["2026-12-11T16:52:30Z", 42.88, "shopify"],
         ["2026-12-14T23:07:41Z", 43.14, "shopify"],
-        ["2026-12-15T16:55:12Z", 43.23, "shopify"]
+        ["2026-12-15T16:55:12Z", 43.23, "shopify"],
+        ["2026-12-16T18:38:41Z", 43.35, "shopify"]
       ]
     },
     "cover-aurora-learn-3x8pin-white": {
-      "current": {"price": 43.23, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527614265", "source": "shopify", "availability": "in_stock", "since": "2026-12-15T16:55:12Z"},
+      "current": {"price": 43.35, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527614265", "source": "shopify", "availability": "in_stock", "since": "2026-12-16T18:38:41Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 40.86, "shopify"],
@@ -254,7 +256,8 @@
         ["2026-12-11T01:04:43Z", 42.74, "shopify"],
         ["2026-12-11T16:52:30Z", 42.88, "shopify"],
         ["2026-12-14T23:07:41Z", 43.14, "shopify"],
-        ["2026-12-15T16:55:12Z", 43.23, "shopify"]
+        ["2026-12-15T16:55:12Z", 43.23, "shopify"],
+        ["2026-12-16T18:38:41Z", 43.35, "shopify"]
       ]
     },
     "cpu-9800x3d": {
@@ -332,7 +335,7 @@
       ]
     },
     "fan-matrix-pro-120-white-forward": {
-      "current": {"price": 21.05, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644160313", "source": "shopify", "availability": "unavailable", "since": "2026-12-15T16:55:12Z"},
+      "current": {"price": 21.11, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644160313", "source": "shopify", "availability": "in_stock", "since": "2026-12-16T18:38:41Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 19.9, "shopify"],
@@ -378,11 +381,12 @@
         ["2026-12-03T16:45:27Z", 20.87, "shopify"],
         ["2026-12-04T18:14:18Z", 20.92, "shopify"],
         ["2026-12-07T20:01:46Z", 20.8, "shopify"],
-        ["2026-12-08T19:18:03Z", 20.84, "shopify"]
+        ["2026-12-08T19:18:03Z", 20.84, "shopify"],
+        ["2026-12-16T18:38:41Z", 21.11, "shopify"]
       ]
     },
     "fan-matrix-pro-120-white-reverse": {
-      "current": {"price": 21.05, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644193081", "source": "shopify", "availability": "in_stock", "since": "2026-12-15T16:55:12Z"},
+      "current": {"price": 21.11, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644193081", "source": "shopify", "availability": "in_stock", "since": "2026-12-16T18:38:41Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 19.9, "shopify"],
@@ -436,7 +440,8 @@
         ["2026-12-11T01:04:43Z", 20.82, "shopify"],
         ["2026-12-11T16:52:30Z", 20.89, "shopify"],
         ["2026-12-14T23:07:41Z", 21.01, "shopify"],
-        ["2026-12-15T16:55:12Z", 21.05, "shopify"]
+        ["2026-12-15T16:55:12Z", 21.05, "shopify"],
+        ["2026-12-16T18:38:41Z", 21.11, "shopify"]
       ]
     },
     "gpu-asus-tuf-5070ti-btf-oc-white": {
@@ -448,7 +453,7 @@
       ]
     },
     "gpu-asus-tuf-5070ti-oc-white": {
-      "current": {"price": 1829.0, "merchant": "galaxus", "url": "https://geizhals.de/asus-tuf-gaming-geforce-rtx-5070-ti-oc-white-90yv0md3-m0na00-a3480862.html?hloc=de", "source": "geizhals", "availability": "unavailable", "since": "2026-12-16T07:51:44Z"},
+      "current": {"price": 1779.0, "merchant": "galaxus", "url": "https://geizhals.de/asus-tuf-gaming-geforce-rtx-5070-ti-oc-white-90yv0md3-m0na00-a3480862.html?hloc=de", "source": "geizhals", "availability": "unavailable", "since": "2026-12-16T18:38:41Z"},
       "notified": {"price": 1849.73, "at": "2026-11-18T10:29:20Z", "kinds": ["drop"]},
       "history": [
         ["2026-10-01T10:26:36Z", 1413.01, "geizhals"],
@@ -484,8 +489,8 @@
       ]
     },
     "gpu-gigabyte-aero-oc": {
-      "current": {"price": 1649.0, "merchant": "PC-KING", "url": "https://geizhals.de/gigabyte-geforce-rtx-5070-ti-aero-oc-16g-gv-n507taero-oc-16gd-a3381846.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-14T23:07:41Z"},
-      "notified": {"price": 1648.99, "at": "2026-12-13T00:52:18Z", "kinds": ["drop"]},
+      "current": {"price": 1749.0, "merchant": "galaxus", "url": "https://geizhals.de/gigabyte-geforce-rtx-5070-ti-aero-oc-16g-gv-n507taero-oc-16gd-a3381846.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-16T18:38:41Z"},
+      "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 1344.0, "geizhals"],
         ["2026-10-13T08:56:08Z", 1353.0, "geizhals"],
@@ -521,11 +526,12 @@
         ["2026-12-11T16:52:30Z", 1685.58, "geizhals"],
         ["2026-12-12T08:34:45Z", 1685.52, "geizhals"],
         ["2026-12-13T00:52:18Z", 1648.99, "geizhals"],
-        ["2026-12-14T23:07:41Z", 1649.0, "geizhals"]
+        ["2026-12-14T23:07:41Z", 1649.0, "geizhals"],
+        ["2026-12-16T18:38:41Z", 1749.0, "geizhals"]
       ]
     },
     "gpu-gigabyte-eagle-oc-ice-sff": {
-      "current": {"price": 1620.0, "merchant": "CollectraX", "url": "https://geizhals.de/gigabyte-geforce-rtx-5070-ti-eagle-oc-ice-sff-16g-gv-n507teagleoc-ice-16gd-a3381837.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-16T07:51:44Z"},
+      "current": {"price": 1659.0, "merchant": "galaxus", "url": "https://geizhals.de/gigabyte-geforce-rtx-5070-ti-eagle-oc-ice-sff-16g-gv-n507teagleoc-ice-16gd-a3381837.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-16T18:38:41Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 1219.0, "geizhals"],
@@ -566,11 +572,12 @@
         ["2026-12-02T14:00:23Z", 1578.58, "geizhals"],
         ["2026-12-03T16:45:27Z", 1699.0, "geizhals"],
         ["2026-12-15T16:55:12Z", 1499.0, "geizhals"],
-        ["2026-12-16T07:51:44Z", 1620.0, "geizhals"]
+        ["2026-12-16T07:51:44Z", 1620.0, "geizhals"],
+        ["2026-12-16T18:38:41Z", 1659.0, "geizhals"]
       ]
     },
     "gpu-inno3d-x3-oc-white": {
-      "current": {"price": 1599.99, "merchant": "pcspezi-kf", "url": "https://geizhals.de/inno3d-geforce-rtx-5070-ti-x3-oc-white-n507t3-16d7x-176068w-a3394854.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-15T16:55:12Z"},
+      "current": {"price": 1574.45, "merchant": "notebooksbilliger.de", "url": "https://geizhals.de/inno3d-geforce-rtx-5070-ti-x3-oc-white-n507t3-16d7x-176068w-a3394854.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-16T18:38:41Z"},
       "notified": {"price": 1577.33, "at": "2026-12-14T23:07:41Z", "kinds": ["drop"]},
       "history": [
         ["2026-10-01T10:26:36Z", 1279.0, "geizhals"],
@@ -582,7 +589,8 @@
         ["2026-11-19T18:29:10Z", 1659.99, "geizhals"],
         ["2026-12-03T16:45:27Z", 1599.99, "geizhals"],
         ["2026-12-14T23:07:41Z", 1577.33, "geizhals"],
-        ["2026-12-15T16:55:12Z", 1599.99, "geizhals"]
+        ["2026-12-15T16:55:12Z", 1599.99, "geizhals"],
+        ["2026-12-16T18:38:41Z", 1574.45, "geizhals"]
       ]
     },
     "gpu-kfa2-1click-oc-white": {
@@ -863,8 +871,8 @@
       ]
     },
     "ram-vengeance-rgb-white-c30w": {
-      "current": {"price": 599.0, "merchant": "PC-KING", "url": "https://geizhals.de/corsair-vengeance-rgb-weiss-dimm-kit-32gb-cmh32gx5m2b6000c30w-a3000831.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-14T23:07:41Z"},
-      "notified": {"price": 599.0, "at": "2026-12-14T23:07:41Z", "kinds": ["drop", "deal"]},
+      "current": {"price": 704.99, "merchant": "Amazon.de", "url": "https://geizhals.de/corsair-vengeance-rgb-weiss-dimm-kit-32gb-cmh32gx5m2b6000c30w-a3000831.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-16T18:38:41Z"},
+      "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 599.0, "geizhals"],
         ["2026-10-05T22:49:57Z", 429.99, "geizhals"],
@@ -881,7 +889,8 @@
         ["2026-12-07T06:12:52Z", 704.99, "geizhals"],
         ["2026-12-11T16:52:30Z", 599.0, "geizhals"],
         ["2026-12-13T00:52:18Z", 704.99, "geizhals"],
-        ["2026-12-14T23:07:41Z", 599.0, "geizhals"]
+        ["2026-12-14T23:07:41Z", 599.0, "geizhals"],
+        ["2026-12-16T18:38:41Z", 704.99, "geizhals"]
       ]
     },
     "ram-vengeance-rgb-white-z30w": {
@@ -1006,8 +1015,8 @@
       ]
     },
     "ssd-wd-black-sn7100-2tb": {
-      "current": {"price": 398.99, "merchant": "Mindfactory", "url": "https://geizhals.de/western-digital-wd-black-sn7100-nvme-ssd-2tb-wds200t4x0e-00cja0-a3372712.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-16T07:51:44Z"},
-      "notified": null,
+      "current": {"price": 299.99, "merchant": "amazon.de", "url": "https://www.billiger.de/products/5154842711-western-digital-wd-black-sn7100-nvme-m-2-2280-ssd-2-tb", "source": "billiger", "availability": "unknown", "since": "2026-12-16T18:38:41Z"},
+      "notified": {"price": 299.99, "at": "2026-12-16T18:38:41Z", "kinds": ["drop", "deal"]},
       "history": [
         ["2026-10-01T10:26:36Z", 271.9, "geizhals"],
         ["2026-10-01T17:21:30Z", 269.9, "billiger"],
@@ -1120,7 +1129,8 @@
         ["2026-12-10T07:48:19Z", 383.9, "billiger"],
         ["2026-12-13T14:07:48Z", 398.99, "geizhals"],
         ["2026-12-14T05:12:41Z", 383.9, "billiger"],
-        ["2026-12-16T07:51:44Z", 398.99, "geizhals"]
+        ["2026-12-16T07:51:44Z", 398.99, "geizhals"],
+        ["2026-12-16T18:38:41Z", 299.99, "billiger"]
       ]
     },
     "ssd-wd-black-sn850x-2tb": {
