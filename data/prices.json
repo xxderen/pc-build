@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-16T18:38:41Z",
+  "updated_at": "2026-12-17T00:43:54Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-16T07:51:44Z"},
@@ -261,7 +261,7 @@
       ]
     },
     "cpu-9800x3d": {
-      "current": {"price": 369.99, "merchant": "Amazon.de", "url": "https://geizhals.de/amd-ryzen-7-9800x3d-100-100001084wof-a3336051.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-11T16:52:30Z"},
+      "current": {"price": 369.99, "merchant": "amazon.de", "url": "https://www.billiger.de/products/5107733300-amd-ryzen-7-9800x3d-4-70-5-20-ghz-boxed-ohne-kuehler-100-100001084wof", "source": "billiger", "availability": "unknown", "since": "2026-12-17T00:43:54Z"},
       "notified": {"price": 369.99, "at": "2026-12-11T16:52:30Z", "kinds": ["drop"]},
       "history": [
         ["2026-10-01T10:26:36Z", 389.0, "geizhals"],
@@ -331,7 +331,8 @@
         ["2026-12-08T19:18:03Z", 378.9, "geizhals"],
         ["2026-12-09T18:13:24Z", 376.9, "geizhals"],
         ["2026-12-10T07:48:19Z", 378.0, "geizhals"],
-        ["2026-12-11T16:52:30Z", 369.99, "geizhals"]
+        ["2026-12-11T16:52:30Z", 369.99, "geizhals"],
+        ["2026-12-17T00:43:54Z", 369.99, "billiger"]
       ]
     },
     "fan-matrix-pro-120-white-forward": {
@@ -871,7 +872,7 @@
       ]
     },
     "ram-vengeance-rgb-white-c30w": {
-      "current": {"price": 704.99, "merchant": "Amazon.de", "url": "https://geizhals.de/corsair-vengeance-rgb-weiss-dimm-kit-32gb-cmh32gx5m2b6000c30w-a3000831.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-16T18:38:41Z"},
+      "current": {"price": 704.99, "merchant": "amazon.de", "url": "https://www.billiger.de/products/4560508961-corsair-vengeance-rgb-ddr5-6000-32gb-kit-2x16gb-cl30-weiss-cmh32gx5m2b6000c30w", "source": "billiger", "availability": "unknown", "since": "2026-12-17T00:43:54Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 599.0, "geizhals"],
@@ -890,7 +891,8 @@
         ["2026-12-11T16:52:30Z", 599.0, "geizhals"],
         ["2026-12-13T00:52:18Z", 704.99, "geizhals"],
         ["2026-12-14T23:07:41Z", 599.0, "geizhals"],
-        ["2026-12-16T18:38:41Z", 704.99, "geizhals"]
+        ["2026-12-16T18:38:41Z", 704.99, "geizhals"],
+        ["2026-12-17T00:43:54Z", 704.99, "billiger"]
       ]
     },
     "ram-vengeance-rgb-white-z30w": {
