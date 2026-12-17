@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-17T18:53:10Z",
+  "updated_at": "2026-12-17T22:39:31Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-16T07:51:44Z"},
@@ -15,7 +15,7 @@
       ]
     },
     "board-b850-aorus-elite-wifi7-ice": {
-      "current": {"price": 188.81, "merchant": "Mindfactory", "url": "https://geizhals.de/gigabyte-b850-aorus-elite-wifi7-ice-a3380369.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-17T18:53:10Z"},
+      "current": {"price": 189.47, "merchant": "galaxus", "url": "https://geizhals.de/gigabyte-b850-aorus-elite-wifi7-ice-a3380369.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-17T22:39:31Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 187.4, "geizhals"],
@@ -65,7 +65,8 @@
         ["2026-12-16T18:38:41Z", 188.88, "geizhals"],
         ["2026-12-17T06:51:59Z", 188.85, "geizhals"],
         ["2026-12-17T13:58:06Z", 188.83, "geizhals"],
-        ["2026-12-17T18:53:10Z", 188.81, "geizhals"]
+        ["2026-12-17T18:53:10Z", 188.81, "geizhals"],
+        ["2026-12-17T22:39:31Z", 189.47, "geizhals"]
       ]
     },
     "case-lb600dx-white": {
@@ -588,7 +589,7 @@
       ]
     },
     "gpu-inno3d-x3-oc-white": {
-      "current": {"price": 1498.96, "merchant": "notebooksbilliger.de", "url": "https://geizhals.de/inno3d-geforce-rtx-5070-ti-x3-oc-white-n507t3-16d7x-176068w-a3394854.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-17T18:53:10Z"},
+      "current": {"price": 1558.99, "merchant": "electronis.de", "url": "https://geizhals.de/inno3d-geforce-rtx-5070-ti-x3-oc-white-n507t3-16d7x-176068w-a3394854.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-17T22:39:31Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 1279.0, "geizhals"],
@@ -604,7 +605,8 @@
         ["2026-12-16T18:38:41Z", 1574.45, "geizhals"],
         ["2026-12-17T06:51:59Z", 1558.99, "geizhals"],
         ["2026-12-17T13:58:06Z", 1417.0, "geizhals"],
-        ["2026-12-17T18:53:10Z", 1498.96, "geizhals"]
+        ["2026-12-17T18:53:10Z", 1498.96, "geizhals"],
+        ["2026-12-17T22:39:31Z", 1558.99, "geizhals"]
       ]
     },
     "gpu-kfa2-1click-oc-white": {
@@ -653,7 +655,7 @@
       "history": []
     },
     "gpu-zotac-solid-core-oc-white": {
-      "current": {"price": 1640.98, "merchant": "galaxus", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-17T18:53:10Z"},
+      "current": {"price": 1640.98, "merchant": "computeruniverse.net", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-17T22:39:31Z"},
       "notified": null,
       "history": [
         ["2026-10-04T09:20:23Z", 1161.49, "geizhals"],
