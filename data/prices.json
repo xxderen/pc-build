@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-18T14:39:59Z",
+  "updated_at": "2026-12-18T19:29:03Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-16T07:51:44Z"},
@@ -143,7 +143,7 @@
       ]
     },
     "cover-aurora-learn-24pin-white": {
-      "current": {"price": 43.32, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527548729", "source": "shopify", "availability": "in_stock", "since": "2026-12-17T18:53:10Z"},
+      "current": {"price": 43.35, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527548729", "source": "shopify", "availability": "in_stock", "since": "2026-12-18T19:29:03Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 40.86, "shopify"],
@@ -201,11 +201,12 @@
         ["2026-12-14T23:07:41Z", 43.14, "shopify"],
         ["2026-12-15T16:55:12Z", 43.23, "shopify"],
         ["2026-12-16T18:38:41Z", 43.35, "shopify"],
-        ["2026-12-17T18:53:10Z", 43.32, "shopify"]
+        ["2026-12-17T18:53:10Z", 43.32, "shopify"],
+        ["2026-12-18T19:29:03Z", 43.35, "shopify"]
       ]
     },
     "cover-aurora-learn-3x8pin-white": {
-      "current": {"price": 43.32, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527614265", "source": "shopify", "availability": "in_stock", "since": "2026-12-17T18:53:10Z"},
+      "current": {"price": 43.35, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527614265", "source": "shopify", "availability": "in_stock", "since": "2026-12-18T19:29:03Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 40.86, "shopify"],
@@ -263,7 +264,8 @@
         ["2026-12-14T23:07:41Z", 43.14, "shopify"],
         ["2026-12-15T16:55:12Z", 43.23, "shopify"],
         ["2026-12-16T18:38:41Z", 43.35, "shopify"],
-        ["2026-12-17T18:53:10Z", 43.32, "shopify"]
+        ["2026-12-17T18:53:10Z", 43.32, "shopify"],
+        ["2026-12-18T19:29:03Z", 43.35, "shopify"]
       ]
     },
     "cpu-9800x3d": {
@@ -344,7 +346,7 @@
       ]
     },
     "fan-matrix-pro-120-white-forward": {
-      "current": {"price": 21.1, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644160313", "source": "shopify", "availability": "in_stock", "since": "2026-12-17T18:53:10Z"},
+      "current": {"price": 21.11, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644160313", "source": "shopify", "availability": "in_stock", "since": "2026-12-18T19:29:03Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 19.9, "shopify"],
@@ -392,11 +394,12 @@
         ["2026-12-07T20:01:46Z", 20.8, "shopify"],
         ["2026-12-08T19:18:03Z", 20.84, "shopify"],
         ["2026-12-16T18:38:41Z", 21.11, "shopify"],
-        ["2026-12-17T18:53:10Z", 21.1, "shopify"]
+        ["2026-12-17T18:53:10Z", 21.1, "shopify"],
+        ["2026-12-18T19:29:03Z", 21.11, "shopify"]
       ]
     },
     "fan-matrix-pro-120-white-reverse": {
-      "current": {"price": 21.1, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644193081", "source": "shopify", "availability": "in_stock", "since": "2026-12-17T18:53:10Z"},
+      "current": {"price": 21.11, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644193081", "source": "shopify", "availability": "in_stock", "since": "2026-12-18T19:29:03Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 19.9, "shopify"],
@@ -452,7 +455,8 @@
         ["2026-12-14T23:07:41Z", 21.01, "shopify"],
         ["2026-12-15T16:55:12Z", 21.05, "shopify"],
         ["2026-12-16T18:38:41Z", 21.11, "shopify"],
-        ["2026-12-17T18:53:10Z", 21.1, "shopify"]
+        ["2026-12-17T18:53:10Z", 21.1, "shopify"],
+        ["2026-12-18T19:29:03Z", 21.11, "shopify"]
       ]
     },
     "gpu-asus-tuf-5070ti-btf-oc-white": {
@@ -657,7 +661,7 @@
       "history": []
     },
     "gpu-zotac-solid-core-oc-white": {
-      "current": {"price": 1654.96, "merchant": "galaxus", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-18T14:39:59Z"},
+      "current": {"price": 1654.96, "merchant": "computeruniverse.net", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-18T19:29:03Z"},
       "notified": null,
       "history": [
         ["2026-10-04T09:20:23Z", 1161.49, "geizhals"],
