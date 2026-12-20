@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-20T05:31:13Z",
+  "updated_at": "2026-12-20T11:38:13Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-16T07:51:44Z"},
@@ -554,7 +554,7 @@
       ]
     },
     "gpu-gigabyte-eagle-oc-ice-sff": {
-      "current": {"price": 1659.0, "merchant": "galaxus", "url": "https://geizhals.de/gigabyte-geforce-rtx-5070-ti-eagle-oc-ice-sff-16g-gv-n507teagleoc-ice-16gd-a3381837.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-19T21:34:19Z"},
+      "current": {"price": 1624.0, "merchant": "computeruniverse.net", "url": "https://geizhals.de/gigabyte-geforce-rtx-5070-ti-eagle-oc-ice-sff-16g-gv-n507teagleoc-ice-16gd-a3381837.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-20T11:38:13Z"},
       "notified": {"price": 1613.79, "at": "2026-12-19T01:58:39Z", "kinds": ["drop"]},
       "history": [
         ["2026-10-01T10:26:36Z", 1219.0, "geizhals"],
@@ -603,7 +603,8 @@
         ["2026-12-19T07:40:54Z", 1609.13, "geizhals"],
         ["2026-12-19T13:50:38Z", 1605.0, "geizhals"],
         ["2026-12-19T18:05:45Z", 1635.0, "geizhals"],
-        ["2026-12-19T21:34:19Z", 1659.0, "geizhals"]
+        ["2026-12-19T21:34:19Z", 1659.0, "geizhals"],
+        ["2026-12-20T11:38:13Z", 1624.0, "geizhals"]
       ]
     },
     "gpu-inno3d-x3-oc-white": {
@@ -673,7 +674,7 @@
       "history": []
     },
     "gpu-zotac-solid-core-oc-white": {
-      "current": {"price": 1682.92, "merchant": "galaxus", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-19T21:34:19Z"},
+      "current": {"price": 1689.91, "merchant": "galaxus", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-20T11:38:13Z"},
       "notified": null,
       "history": [
         ["2026-10-04T09:20:23Z", 1161.49, "geizhals"],
@@ -695,7 +696,8 @@
         ["2026-12-18T14:39:59Z", 1654.96, "geizhals"],
         ["2026-12-19T01:58:39Z", 1661.95, "geizhals"],
         ["2026-12-19T13:50:38Z", 1675.93, "geizhals"],
-        ["2026-12-19T21:34:19Z", 1682.92, "geizhals"]
+        ["2026-12-19T21:34:19Z", 1682.92, "geizhals"],
+        ["2026-12-20T11:38:13Z", 1689.91, "geizhals"]
       ]
     },
     "hub-asiahorse-umbra": {
