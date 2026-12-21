@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-21T11:36:32Z",
+  "updated_at": "2026-12-21T20:47:48Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-16T07:51:44Z"},
@@ -145,7 +145,7 @@
       ]
     },
     "cover-aurora-learn-24pin-white": {
-      "current": {"price": 43.35, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527548729", "source": "shopify", "availability": "in_stock", "since": "2026-12-18T19:29:03Z"},
+      "current": {"price": 43.33, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527548729", "source": "shopify", "availability": "in_stock", "since": "2026-12-21T20:47:48Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 40.86, "shopify"],
@@ -204,11 +204,12 @@
         ["2026-12-15T16:55:12Z", 43.23, "shopify"],
         ["2026-12-16T18:38:41Z", 43.35, "shopify"],
         ["2026-12-17T18:53:10Z", 43.32, "shopify"],
-        ["2026-12-18T19:29:03Z", 43.35, "shopify"]
+        ["2026-12-18T19:29:03Z", 43.35, "shopify"],
+        ["2026-12-21T20:47:48Z", 43.33, "shopify"]
       ]
     },
     "cover-aurora-learn-3x8pin-white": {
-      "current": {"price": 43.35, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527614265", "source": "shopify", "availability": "in_stock", "since": "2026-12-18T19:29:03Z"},
+      "current": {"price": 43.33, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527614265", "source": "shopify", "availability": "in_stock", "since": "2026-12-21T20:47:48Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 40.86, "shopify"],
@@ -267,7 +268,8 @@
         ["2026-12-15T16:55:12Z", 43.23, "shopify"],
         ["2026-12-16T18:38:41Z", 43.35, "shopify"],
         ["2026-12-17T18:53:10Z", 43.32, "shopify"],
-        ["2026-12-18T19:29:03Z", 43.35, "shopify"]
+        ["2026-12-18T19:29:03Z", 43.35, "shopify"],
+        ["2026-12-21T20:47:48Z", 43.33, "shopify"]
       ]
     },
     "cpu-9800x3d": {
