@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-21T20:47:48Z",
+  "updated_at": "2026-12-22T09:50:13Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-16T07:51:44Z"},
@@ -15,7 +15,7 @@
       ]
     },
     "board-b850-aorus-elite-wifi7-ice": {
-      "current": {"price": 189.47, "merchant": "Amazon.de", "url": "https://geizhals.de/gigabyte-b850-aorus-elite-wifi7-ice-a3380369.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-19T07:40:54Z"},
+      "current": {"price": 190.11, "merchant": "notebooksbilliger.de", "url": "https://geizhals.de/gigabyte-b850-aorus-elite-wifi7-ice-a3380369.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-22T09:50:13Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 187.4, "geizhals"],
@@ -66,7 +66,8 @@
         ["2026-12-17T06:51:59Z", 188.85, "geizhals"],
         ["2026-12-17T13:58:06Z", 188.83, "geizhals"],
         ["2026-12-17T18:53:10Z", 188.81, "geizhals"],
-        ["2026-12-17T22:39:31Z", 189.47, "geizhals"]
+        ["2026-12-17T22:39:31Z", 189.47, "geizhals"],
+        ["2026-12-22T09:50:13Z", 190.11, "geizhals"]
       ]
     },
     "case-lb600dx-white": {
@@ -273,7 +274,7 @@
       ]
     },
     "cpu-9800x3d": {
-      "current": {"price": 369.0, "merchant": "amazon.de", "url": "https://www.billiger.de/products/5107733300-amd-ryzen-7-9800x3d-4-70-5-20-ghz-boxed-ohne-kuehler-100-100001084wof", "source": "billiger", "availability": "unknown", "since": "2026-12-21T11:36:32Z"},
+      "current": {"price": 369.0, "merchant": "galaxus", "url": "https://geizhals.de/amd-ryzen-7-9800x3d-100-100001084wof-a3336051.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-22T09:50:13Z"},
       "notified": {"price": 369.99, "at": "2026-12-11T16:52:30Z", "kinds": ["drop"]},
       "history": [
         ["2026-10-01T10:26:36Z", 389.0, "geizhals"],
@@ -351,7 +352,8 @@
         ["2026-12-19T01:58:39Z", 369.0, "geizhals"],
         ["2026-12-20T00:28:16Z", 369.0, "billiger"],
         ["2026-12-20T05:31:13Z", 369.0, "geizhals"],
-        ["2026-12-21T11:36:32Z", 369.0, "billiger"]
+        ["2026-12-21T11:36:32Z", 369.0, "billiger"],
+        ["2026-12-22T09:50:13Z", 369.0, "geizhals"]
       ]
     },
     "fan-matrix-pro-120-white-forward": {
@@ -613,7 +615,7 @@
       ]
     },
     "gpu-inno3d-x3-oc-white": {
-      "current": {"price": 1558.99, "merchant": "electronis.de", "url": "https://geizhals.de/inno3d-geforce-rtx-5070-ti-x3-oc-white-n507t3-16d7x-176068w-a3394854.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-17T22:39:31Z"},
+      "current": {"price": 1558.99, "merchant": "pcspezi-kf", "url": "https://geizhals.de/inno3d-geforce-rtx-5070-ti-x3-oc-white-n507t3-16d7x-176068w-a3394854.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-22T09:50:13Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 1279.0, "geizhals"],
@@ -679,7 +681,7 @@
       "history": []
     },
     "gpu-zotac-solid-core-oc-white": {
-      "current": {"price": 1696.9, "merchant": "galaxus", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-20T20:27:05Z"},
+      "current": {"price": 1724.86, "merchant": "galaxus", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-22T09:50:13Z"},
       "notified": null,
       "history": [
         ["2026-10-04T09:20:23Z", 1161.49, "geizhals"],
@@ -703,7 +705,8 @@
         ["2026-12-19T13:50:38Z", 1675.93, "geizhals"],
         ["2026-12-19T21:34:19Z", 1682.92, "geizhals"],
         ["2026-12-20T11:38:13Z", 1689.91, "geizhals"],
-        ["2026-12-20T20:27:05Z", 1696.9, "geizhals"]
+        ["2026-12-20T20:27:05Z", 1696.9, "geizhals"],
+        ["2026-12-22T09:50:13Z", 1724.86, "geizhals"]
       ]
     },
     "hub-asiahorse-umbra": {
@@ -858,7 +861,7 @@
       ]
     },
     "paste-kryonaut-1g": {
-      "current": {"price": 5.89, "merchant": "Mindfactory", "url": "https://geizhals.de/thermal-grizzly-kryonaut-waermeleitpaste-tg-k-001-rs-a1297196.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-15T16:55:12Z"},
+      "current": {"price": 5.9, "merchant": "Alternate", "url": "https://geizhals.de/thermal-grizzly-kryonaut-waermeleitpaste-tg-k-001-rs-a1297196.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-22T09:50:13Z"},
       "notified": {"price": 5.9, "at": "2026-12-11T01:04:43Z", "kinds": ["drop", "deal"]},
       "history": [
         ["2026-10-01T10:26:36Z", 6.88, "geizhals"],
@@ -885,7 +888,8 @@
         ["2026-12-11T01:04:43Z", 5.9, "geizhals"],
         ["2026-12-11T16:52:30Z", 5.89, "geizhals"],
         ["2026-12-14T23:07:41Z", 5.9, "geizhals"],
-        ["2026-12-15T16:55:12Z", 5.89, "geizhals"]
+        ["2026-12-15T16:55:12Z", 5.89, "geizhals"],
+        ["2026-12-22T09:50:13Z", 5.9, "geizhals"]
       ]
     },
     "paste-mx6-2g": {
@@ -928,7 +932,7 @@
       ]
     },
     "ram-vengeance-rgb-white-c30w": {
-      "current": {"price": 704.99, "merchant": "Galaxus.de", "url": "https://www.billiger.de/products/4560508961-corsair-vengeance-rgb-ddr5-6000-32gb-kit-2x16gb-cl30-weiss-cmh32gx5m2b6000c30w", "source": "billiger", "availability": "unknown", "since": "2026-12-21T11:36:32Z"},
+      "current": {"price": 704.99, "merchant": "galaxus", "url": "https://geizhals.de/corsair-vengeance-rgb-weiss-dimm-kit-32gb-cmh32gx5m2b6000c30w-a3000831.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-22T09:50:13Z"},
       "notified": {"price": 704.99, "at": "2026-12-20T00:28:16Z", "kinds": ["drop"]},
       "history": [
         ["2026-10-01T10:26:36Z", 599.0, "geizhals"],
@@ -954,11 +958,12 @@
         ["2026-12-19T07:40:54Z", 704.99, "geizhals"],
         ["2026-12-20T00:28:16Z", 704.99, "billiger"],
         ["2026-12-20T05:31:13Z", 704.99, "geizhals"],
-        ["2026-12-21T11:36:32Z", 704.99, "billiger"]
+        ["2026-12-21T11:36:32Z", 704.99, "billiger"],
+        ["2026-12-22T09:50:13Z", 704.99, "geizhals"]
       ]
     },
     "ram-vengeance-rgb-white-z30w": {
-      "current": null,
+      "current": {"price": 851.6, "merchant": "galaxus", "url": "https://geizhals.de/corsair-vengeance-rgb-weiss-dimm-kit-32gb-cmh32gx5m2b6000z30w-a3374073.html?hloc=de", "source": "geizhals", "availability": "unavailable", "since": "2026-12-22T09:50:13Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 683.88, "geizhals"],
