@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-25T16:44:30Z",
+  "updated_at": "2026-12-25T21:49:04Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-16T07:51:44Z"},
@@ -847,7 +847,7 @@
       ]
     },
     "mon-msi-mag-272qp-qd-oled-x24": {
-      "current": {"price": 372.95, "merchant": "Coolblue", "url": "https://geizhals.de/msi-mag-272qp-qd-oled-x24-9s6-3cf89a-001-a3808816.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-23T21:53:03Z"},
+      "current": {"price": 373.9, "merchant": "Coolblue", "url": "https://geizhals.de/msi-mag-272qp-qd-oled-x24-9s6-3cf89a-001-a3808816.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-25T21:49:04Z"},
       "notified": {"price": 372.95, "at": "2026-12-23T21:53:03Z", "kinds": ["drop"]},
       "history": [
         ["2026-10-01T10:26:36Z", 375.9, "geizhals"],
@@ -889,7 +889,8 @@
         ["2026-12-18T01:55:50Z", 378.9, "geizhals"],
         ["2026-12-19T01:58:39Z", 377.9, "geizhals"],
         ["2026-12-20T16:49:21Z", 376.9, "geizhals"],
-        ["2026-12-23T21:53:03Z", 372.95, "geizhals"]
+        ["2026-12-23T21:53:03Z", 372.95, "geizhals"],
+        ["2026-12-25T21:49:04Z", 373.9, "geizhals"]
       ]
     },
     "paste-kryonaut-1g": {
@@ -964,7 +965,7 @@
       ]
     },
     "ram-vengeance-rgb-white-c30w": {
-      "current": {"price": 704.99, "merchant": "galaxus", "url": "https://geizhals.de/corsair-vengeance-rgb-weiss-dimm-kit-32gb-cmh32gx5m2b6000c30w-a3000831.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-24T09:08:01Z"},
+      "current": {"price": 936.61, "merchant": "galaxus", "url": "https://geizhals.de/corsair-vengeance-rgb-weiss-dimm-kit-32gb-cmh32gx5m2b6000c30w-a3000831.html?hloc=de", "source": "geizhals", "availability": "unavailable", "since": "2026-12-25T21:49:04Z"},
       "notified": {"price": 704.99, "at": "2026-12-20T00:28:16Z", "kinds": ["drop"]},
       "history": [
         ["2026-10-01T10:26:36Z", 599.0, "geizhals"],
@@ -1128,7 +1129,7 @@
       ]
     },
     "ssd-wd-black-sn7100-2tb": {
-      "current": {"price": 359.0, "merchant": "POS-TEC", "url": "https://www.billiger.de/products/5154842711-western-digital-wd-black-sn7100-nvme-m-2-2280-ssd-2-tb", "source": "billiger", "availability": "unknown", "since": "2026-12-24T21:49:37Z"},
+      "current": {"price": 398.99, "merchant": "Mindfactory", "url": "https://geizhals.de/western-digital-wd-black-sn7100-nvme-ssd-2tb-wds200t4x0e-00cja0-a3372712.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-25T21:49:04Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 271.9, "geizhals"],
@@ -1258,7 +1259,8 @@
         ["2026-12-23T21:53:03Z", 398.99, "geizhals"],
         ["2026-12-24T02:14:41Z", 359.0, "billiger"],
         ["2026-12-24T09:08:01Z", 398.99, "geizhals"],
-        ["2026-12-24T21:49:37Z", 359.0, "billiger"]
+        ["2026-12-24T21:49:37Z", 359.0, "billiger"],
+        ["2026-12-25T21:49:04Z", 398.99, "geizhals"]
       ]
     },
     "ssd-wd-black-sn850x-2tb": {
