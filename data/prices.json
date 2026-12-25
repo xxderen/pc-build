@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-24T21:49:37Z",
+  "updated_at": "2026-12-25T16:44:30Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-16T07:51:44Z"},
@@ -704,7 +704,7 @@
       "history": []
     },
     "gpu-zotac-solid-core-oc-white": {
-      "current": {"price": 1759.81, "merchant": "computeruniverse.net", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-24T09:08:01Z"},
+      "current": {"price": 1766.8, "merchant": "computeruniverse.net", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-25T16:44:30Z"},
       "notified": null,
       "history": [
         ["2026-10-04T09:20:23Z", 1161.49, "geizhals"],
@@ -733,7 +733,8 @@
         ["2026-12-22T22:16:31Z", 1731.85, "geizhals"],
         ["2026-12-23T17:00:14Z", 1745.83, "geizhals"],
         ["2026-12-23T21:53:03Z", 1752.82, "geizhals"],
-        ["2026-12-24T09:08:01Z", 1759.81, "geizhals"]
+        ["2026-12-24T09:08:01Z", 1759.81, "geizhals"],
+        ["2026-12-25T16:44:30Z", 1766.8, "geizhals"]
       ]
     },
     "hub-asiahorse-umbra": {
@@ -998,7 +999,7 @@
       ]
     },
     "ram-vengeance-rgb-white-z30w": {
-      "current": null,
+      "current": {"price": 899.99, "merchant": "tekaro_de", "url": "https://geizhals.de/corsair-vengeance-rgb-weiss-dimm-kit-32gb-cmh32gx5m2b6000z30w-a3374073.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-25T16:44:30Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 683.88, "geizhals"],
@@ -1022,7 +1023,8 @@
         ["2026-11-20T17:06:31Z", 695.59, "geizhals"],
         ["2026-12-01T16:25:16Z", 704.99, "geizhals"],
         ["2026-12-07T20:01:46Z", 704.0, "geizhals"],
-        ["2026-12-10T07:48:19Z", 704.99, "geizhals"]
+        ["2026-12-10T07:48:19Z", 704.99, "geizhals"],
+        ["2026-12-25T16:44:30Z", 899.99, "geizhals"]
       ]
     },
     "ssd-acer-predator-gm7-2tb": {
