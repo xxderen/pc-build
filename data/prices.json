@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-26T08:54:14Z",
+  "updated_at": "2026-12-26T15:31:02Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-16T07:51:44Z"},
@@ -706,7 +706,7 @@
       "history": []
     },
     "gpu-zotac-solid-core-oc-white": {
-      "current": {"price": 1773.79, "merchant": "computeruniverse.net", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-26T08:54:14Z"},
+      "current": {"price": 1780.78, "merchant": "computeruniverse.net", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-26T15:31:02Z"},
       "notified": null,
       "history": [
         ["2026-10-04T09:20:23Z", 1161.49, "geizhals"],
@@ -737,7 +737,8 @@
         ["2026-12-23T21:53:03Z", 1752.82, "geizhals"],
         ["2026-12-24T09:08:01Z", 1759.81, "geizhals"],
         ["2026-12-25T16:44:30Z", 1766.8, "geizhals"],
-        ["2026-12-26T08:54:14Z", 1773.79, "geizhals"]
+        ["2026-12-26T08:54:14Z", 1773.79, "geizhals"],
+        ["2026-12-26T15:31:02Z", 1780.78, "geizhals"]
       ]
     },
     "hub-asiahorse-umbra": {
@@ -1134,7 +1135,7 @@
       ]
     },
     "ssd-wd-black-sn7100-2tb": {
-      "current": {"price": 398.99, "merchant": "Mindfactory", "url": "https://geizhals.de/western-digital-wd-black-sn7100-nvme-ssd-2tb-wds200t4x0e-00cja0-a3372712.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-26T08:54:14Z"},
+      "current": {"price": 359.0, "merchant": "POS-TEC", "url": "https://www.billiger.de/products/5154842711-western-digital-wd-black-sn7100-nvme-m-2-2280-ssd-2-tb", "source": "billiger", "availability": "unknown", "since": "2026-12-26T15:31:02Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 271.9, "geizhals"],
@@ -1267,7 +1268,8 @@
         ["2026-12-24T21:49:37Z", 359.0, "billiger"],
         ["2026-12-25T21:49:04Z", 398.99, "geizhals"],
         ["2026-12-26T02:01:59Z", 359.0, "billiger"],
-        ["2026-12-26T08:54:14Z", 398.99, "geizhals"]
+        ["2026-12-26T08:54:14Z", 398.99, "geizhals"],
+        ["2026-12-26T15:31:02Z", 359.0, "billiger"]
       ]
     },
     "ssd-wd-black-sn850x-2tb": {
