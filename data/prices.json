@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-27T02:42:48Z",
+  "updated_at": "2026-12-27T09:48:43Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-16T07:51:44Z"},
@@ -708,7 +708,7 @@
       "history": []
     },
     "gpu-zotac-solid-core-oc-white": {
-      "current": {"price": 1787.77, "merchant": "computeruniverse.net", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-26T19:55:20Z"},
+      "current": {"price": 1794.76, "merchant": "computeruniverse.net", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-27T09:48:43Z"},
       "notified": null,
       "history": [
         ["2026-10-04T09:20:23Z", 1161.49, "geizhals"],
@@ -741,7 +741,8 @@
         ["2026-12-25T16:44:30Z", 1766.8, "geizhals"],
         ["2026-12-26T08:54:14Z", 1773.79, "geizhals"],
         ["2026-12-26T15:31:02Z", 1780.78, "geizhals"],
-        ["2026-12-26T19:55:20Z", 1787.77, "geizhals"]
+        ["2026-12-26T19:55:20Z", 1787.77, "geizhals"],
+        ["2026-12-27T09:48:43Z", 1794.76, "geizhals"]
       ]
     },
     "hub-asiahorse-umbra": {
@@ -814,7 +815,7 @@
       ]
     },
     "mon-gigabyte-mo27q28gr": {
-      "current": {"price": 459.0, "merchant": "Coolblue", "url": "https://geizhals.de/gigabyte-mo27q28gr-a3779801.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-24T09:08:01Z"},
+      "current": {"price": 458.25, "merchant": "galaxus", "url": "https://geizhals.de/gigabyte-mo27q28gr-a3779801.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-27T09:48:43Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 511.13, "geizhals"],
@@ -850,7 +851,8 @@
         ["2026-12-07T20:01:46Z", 459.0, "geizhals"],
         ["2026-12-13T14:07:48Z", 458.99, "geizhals"],
         ["2026-12-16T07:51:44Z", 429.0, "geizhals"],
-        ["2026-12-23T21:53:03Z", 459.0, "geizhals"]
+        ["2026-12-23T21:53:03Z", 459.0, "geizhals"],
+        ["2026-12-27T09:48:43Z", 458.25, "geizhals"]
       ]
     },
     "mon-msi-mag-272qp-qd-oled-x24": {
@@ -933,7 +935,7 @@
       ]
     },
     "paste-mx6-2g": {
-      "current": {"price": 12.39, "merchant": "pcwerk-meine", "url": "https://geizhals.de/arctic-mx-6-actcp00079a-a2841235.html?hloc=de", "source": "geizhals", "availability": "unavailable", "since": "2026-12-24T16:43:20Z"},
+      "current": {"price": 22.08, "merchant": "snogard", "url": "https://geizhals.de/arctic-mx-6-actcp00079a-a2841235.html?hloc=de", "source": "geizhals", "availability": "unavailable", "since": "2026-12-27T09:48:43Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 3.11, "geizhals"],
@@ -1040,7 +1042,7 @@
       ]
     },
     "ssd-acer-predator-gm7-2tb": {
-      "current": null,
+      "current": {"price": 349.99, "merchant": "BIWIN Tech", "url": "https://geizhals.de/acer-predator-gm7-ssd-2tb-bl-9bwwr-119-a3438312.html?hloc=de", "source": "geizhals", "availability": "unavailable", "since": "2026-12-27T09:48:43Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 259.99, "geizhals"],
@@ -1140,7 +1142,7 @@
       ]
     },
     "ssd-wd-black-sn7100-2tb": {
-      "current": {"price": 359.0, "merchant": "POS-TEC", "url": "https://www.billiger.de/products/5154842711-western-digital-wd-black-sn7100-nvme-m-2-2280-ssd-2-tb", "source": "billiger", "availability": "unknown", "since": "2026-12-26T15:31:02Z"},
+      "current": {"price": 398.99, "merchant": "Mindfactory", "url": "https://geizhals.de/western-digital-wd-black-sn7100-nvme-ssd-2tb-wds200t4x0e-00cja0-a3372712.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-27T09:48:43Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 271.9, "geizhals"],
@@ -1274,7 +1276,8 @@
         ["2026-12-25T21:49:04Z", 398.99, "geizhals"],
         ["2026-12-26T02:01:59Z", 359.0, "billiger"],
         ["2026-12-26T08:54:14Z", 398.99, "geizhals"],
-        ["2026-12-26T15:31:02Z", 359.0, "billiger"]
+        ["2026-12-26T15:31:02Z", 359.0, "billiger"],
+        ["2026-12-27T09:48:43Z", 398.99, "geizhals"]
       ]
     },
     "ssd-wd-black-sn850x-2tb": {
