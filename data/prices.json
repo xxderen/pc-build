@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T02:45:20Z",
+  "updated_at": "2026-12-29T10:25:20Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-16T07:51:44Z"},
@@ -587,8 +587,8 @@
       ]
     },
     "gpu-gigabyte-eagle-oc-ice-sff": {
-      "current": {"price": 1498.0, "merchant": "Alternate", "url": "https://geizhals.de/gigabyte-geforce-rtx-5070-ti-eagle-oc-ice-sff-16g-gv-n507teagleoc-ice-16gd-a3381837.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-24T16:43:20Z"},
-      "notified": {"price": 1498.0, "at": "2026-12-24T16:43:20Z", "kinds": ["drop", "deal"]},
+      "current": {"price": 1659.0, "merchant": "galaxus", "url": "https://geizhals.de/gigabyte-geforce-rtx-5070-ti-eagle-oc-ice-sff-16g-gv-n507teagleoc-ice-16gd-a3381837.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-29T10:25:20Z"},
+      "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 1219.0, "geizhals"],
         ["2026-10-08T06:27:19Z", 1235.99, "geizhals"],
@@ -643,11 +643,12 @@
         ["2026-12-22T17:23:09Z", 1638.63, "geizhals"],
         ["2026-12-22T22:16:31Z", 1630.99, "geizhals"],
         ["2026-12-23T02:42:41Z", 1638.63, "geizhals"],
-        ["2026-12-24T16:43:20Z", 1498.0, "geizhals"]
+        ["2026-12-24T16:43:20Z", 1498.0, "geizhals"],
+        ["2026-12-29T10:25:20Z", 1659.0, "geizhals"]
       ]
     },
     "gpu-inno3d-x3-oc-white": {
-      "current": {"price": 1618.69, "merchant": "Jacob Elektronik direkt", "url": "https://geizhals.de/inno3d-geforce-rtx-5070-ti-x3-oc-white-n507t3-16d7x-176068w-a3394854.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-28T19:44:51Z"},
+      "current": {"price": 1624.2, "merchant": "Jacob Elektronik direkt", "url": "https://geizhals.de/inno3d-geforce-rtx-5070-ti-x3-oc-white-n507t3-16d7x-176068w-a3394854.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-29T10:25:20Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 1279.0, "geizhals"],
@@ -666,7 +667,8 @@
         ["2026-12-17T18:53:10Z", 1498.96, "geizhals"],
         ["2026-12-17T22:39:31Z", 1558.99, "geizhals"],
         ["2026-12-24T09:08:01Z", 1559.0, "geizhals"],
-        ["2026-12-28T19:44:51Z", 1618.69, "geizhals"]
+        ["2026-12-28T19:44:51Z", 1618.69, "geizhals"],
+        ["2026-12-29T10:25:20Z", 1624.2, "geizhals"]
       ]
     },
     "gpu-kfa2-1click-oc-white": {
@@ -715,8 +717,8 @@
       "history": []
     },
     "gpu-zotac-solid-core-oc-white": {
-      "current": {"price": 1829.71, "merchant": "Cyberport.de", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-29T02:45:20Z"},
-      "notified": null,
+      "current": {"price": 1581.05, "merchant": "Cyberport.de", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-29T10:25:20Z"},
+      "notified": {"price": 1581.05, "at": "2026-12-29T10:25:20Z", "kinds": ["drop"]},
       "history": [
         ["2026-10-04T09:20:23Z", 1161.49, "geizhals"],
         ["2026-11-26T22:47:39Z", 1670.66, "geizhals"],
@@ -754,7 +756,8 @@
         ["2026-12-27T21:14:31Z", 1808.74, "geizhals"],
         ["2026-12-28T08:43:06Z", 1815.73, "geizhals"],
         ["2026-12-28T19:44:51Z", 1822.72, "geizhals"],
-        ["2026-12-29T02:45:20Z", 1829.71, "geizhals"]
+        ["2026-12-29T02:45:20Z", 1829.71, "geizhals"],
+        ["2026-12-29T10:25:20Z", 1581.05, "geizhals"]
       ]
     },
     "hub-asiahorse-umbra": {
@@ -1157,7 +1160,7 @@
       ]
     },
     "ssd-wd-black-sn7100-2tb": {
-      "current": {"price": 398.99, "merchant": "Mindfactory", "url": "https://geizhals.de/western-digital-wd-black-sn7100-nvme-ssd-2tb-wds200t4x0e-00cja0-a3372712.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-29T02:45:20Z"},
+      "current": {"price": 369.0, "merchant": "POS-TEC", "url": "https://www.billiger.de/products/5154842711-western-digital-wd-black-sn7100-nvme-m-2-2280-ssd-2-tb", "source": "billiger", "availability": "unknown", "since": "2026-12-29T10:25:20Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 271.9, "geizhals"],
@@ -1295,7 +1298,8 @@
         ["2026-12-27T09:48:43Z", 398.99, "geizhals"],
         ["2026-12-27T16:47:10Z", 359.0, "billiger"],
         ["2026-12-28T19:44:51Z", 369.0, "billiger"],
-        ["2026-12-29T02:45:20Z", 398.99, "geizhals"]
+        ["2026-12-29T02:45:20Z", 398.99, "geizhals"],
+        ["2026-12-29T10:25:20Z", 369.0, "billiger"]
       ]
     },
     "ssd-wd-black-sn850x-2tb": {
