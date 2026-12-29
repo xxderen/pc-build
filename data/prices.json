@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T10:25:20Z",
+  "updated_at": "2026-12-29T18:13:24Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-16T07:51:44Z"},
@@ -147,7 +147,7 @@
       ]
     },
     "cover-aurora-learn-24pin-white": {
-      "current": {"price": 43.46, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527548729", "source": "shopify", "availability": "in_stock", "since": "2026-12-28T19:44:51Z"},
+      "current": {"price": 43.52, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527548729", "source": "shopify", "availability": "in_stock", "since": "2026-12-29T18:13:24Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 40.86, "shopify"],
@@ -211,11 +211,12 @@
         ["2026-12-22T17:23:09Z", 43.4, "shopify"],
         ["2026-12-23T17:00:14Z", 43.45, "shopify"],
         ["2026-12-24T16:43:20Z", 43.38, "shopify"],
-        ["2026-12-28T19:44:51Z", 43.46, "shopify"]
+        ["2026-12-28T19:44:51Z", 43.46, "shopify"],
+        ["2026-12-29T18:13:24Z", 43.52, "shopify"]
       ]
     },
     "cover-aurora-learn-3x8pin-white": {
-      "current": {"price": 43.46, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527614265", "source": "shopify", "availability": "in_stock", "since": "2026-12-28T19:44:51Z"},
+      "current": {"price": 43.52, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527614265", "source": "shopify", "availability": "in_stock", "since": "2026-12-29T18:13:24Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 40.86, "shopify"],
@@ -279,11 +280,12 @@
         ["2026-12-22T17:23:09Z", 43.4, "shopify"],
         ["2026-12-23T17:00:14Z", 43.45, "shopify"],
         ["2026-12-24T16:43:20Z", 43.38, "shopify"],
-        ["2026-12-28T19:44:51Z", 43.46, "shopify"]
+        ["2026-12-28T19:44:51Z", 43.46, "shopify"],
+        ["2026-12-29T18:13:24Z", 43.52, "shopify"]
       ]
     },
     "cpu-9800x3d": {
-      "current": {"price": 379.0, "merchant": "Mindfactory", "url": "https://geizhals.de/amd-ryzen-7-9800x3d-100-100001084wof-a3336051.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-29T02:45:20Z"},
+      "current": {"price": 381.88, "merchant": "Cyberport", "url": "https://www.billiger.de/products/5107733300-amd-ryzen-7-9800x3d-4-70-5-20-ghz-boxed-ohne-kuehler-100-100001084wof", "source": "billiger", "availability": "unknown", "since": "2026-12-29T18:13:24Z"},
       "notified": {"price": 369.99, "at": "2026-12-11T16:52:30Z", "kinds": ["drop"]},
       "history": [
         ["2026-10-01T10:26:36Z", 389.0, "geizhals"],
@@ -371,11 +373,12 @@
         ["2026-12-26T08:54:14Z", 369.0, "geizhals"],
         ["2026-12-26T23:23:34Z", 369.0, "billiger"],
         ["2026-12-27T02:42:48Z", 369.0, "geizhals"],
-        ["2026-12-29T02:45:20Z", 379.0, "geizhals"]
+        ["2026-12-29T02:45:20Z", 379.0, "geizhals"],
+        ["2026-12-29T18:13:24Z", 381.88, "billiger"]
       ]
     },
     "fan-matrix-pro-120-white-forward": {
-      "current": {"price": 21.17, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644160313", "source": "shopify", "availability": "in_stock", "since": "2026-12-28T19:44:51Z"},
+      "current": {"price": 21.19, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644160313", "source": "shopify", "availability": "in_stock", "since": "2026-12-29T18:13:24Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 19.9, "shopify"],
@@ -428,11 +431,12 @@
         ["2026-12-22T17:23:09Z", 21.14, "shopify"],
         ["2026-12-23T17:00:14Z", 21.16, "shopify"],
         ["2026-12-24T16:43:20Z", 21.13, "shopify"],
-        ["2026-12-28T19:44:51Z", 21.17, "shopify"]
+        ["2026-12-28T19:44:51Z", 21.17, "shopify"],
+        ["2026-12-29T18:13:24Z", 21.19, "shopify"]
       ]
     },
     "fan-matrix-pro-120-white-reverse": {
-      "current": {"price": 21.17, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644193081", "source": "shopify", "availability": "in_stock", "since": "2026-12-28T19:44:51Z"},
+      "current": {"price": 21.19, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644193081", "source": "shopify", "availability": "in_stock", "since": "2026-12-29T18:13:24Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 19.9, "shopify"],
@@ -493,7 +497,8 @@
         ["2026-12-22T17:23:09Z", 21.14, "shopify"],
         ["2026-12-23T17:00:14Z", 21.16, "shopify"],
         ["2026-12-24T16:43:20Z", 21.13, "shopify"],
-        ["2026-12-28T19:44:51Z", 21.17, "shopify"]
+        ["2026-12-28T19:44:51Z", 21.17, "shopify"],
+        ["2026-12-29T18:13:24Z", 21.19, "shopify"]
       ]
     },
     "gpu-asus-tuf-5070ti-btf-oc-white": {
@@ -992,8 +997,8 @@
       ]
     },
     "ram-vengeance-rgb-white-c30w": {
-      "current": {"price": 936.61, "merchant": "galaxus", "url": "https://geizhals.de/corsair-vengeance-rgb-weiss-dimm-kit-32gb-cmh32gx5m2b6000c30w-a3000831.html?hloc=de", "source": "geizhals", "availability": "unavailable", "since": "2026-12-27T16:47:10Z"},
-      "notified": {"price": 704.99, "at": "2026-12-26T23:23:34Z", "kinds": ["drop"]},
+      "current": {"price": 936.61, "merchant": "Galaxus.de", "url": "https://www.billiger.de/products/4560508961-corsair-vengeance-rgb-ddr5-6000-32gb-kit-2x16gb-cl30-weiss-cmh32gx5m2b6000c30w", "source": "billiger", "availability": "unknown", "since": "2026-12-29T18:13:24Z"},
+      "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 599.0, "geizhals"],
         ["2026-10-05T22:49:57Z", 429.99, "geizhals"],
@@ -1027,7 +1032,8 @@
         ["2026-12-26T02:01:59Z", 936.61, "billiger"],
         ["2026-12-26T08:54:14Z", 704.99, "geizhals"],
         ["2026-12-26T23:23:34Z", 704.99, "billiger"],
-        ["2026-12-27T02:42:48Z", 704.99, "geizhals"]
+        ["2026-12-27T02:42:48Z", 704.99, "geizhals"],
+        ["2026-12-29T18:13:24Z", 936.61, "billiger"]
       ]
     },
     "ram-vengeance-rgb-white-z30w": {
