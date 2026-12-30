@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T23:51:07Z",
+  "updated_at": "2026-12-30T04:55:55Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-16T07:51:44Z"},
@@ -15,7 +15,7 @@
       ]
     },
     "board-b850-aorus-elite-wifi7-ice": {
-      "current": {"price": 195.94, "merchant": "galaxus", "url": "https://geizhals.de/gigabyte-b850-aorus-elite-wifi7-ice-a3380369.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-29T23:51:07Z"},
+      "current": {"price": 195.93, "merchant": "bueromarkt-ag.de", "url": "https://geizhals.de/gigabyte-b850-aorus-elite-wifi7-ice-a3380369.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-30T04:55:55Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 187.4, "geizhals"],
@@ -68,7 +68,8 @@
         ["2026-12-17T18:53:10Z", 188.81, "geizhals"],
         ["2026-12-17T22:39:31Z", 189.47, "geizhals"],
         ["2026-12-22T09:50:13Z", 190.11, "geizhals"],
-        ["2026-12-29T23:51:07Z", 195.94, "geizhals"]
+        ["2026-12-29T23:51:07Z", 195.94, "geizhals"],
+        ["2026-12-30T04:55:55Z", 195.93, "geizhals"]
       ]
     },
     "case-lb600dx-white": {
@@ -286,8 +287,8 @@
       ]
     },
     "cpu-9800x3d": {
-      "current": {"price": 399.07, "merchant": "Amazon.de", "url": "https://geizhals.de/amd-ryzen-7-9800x3d-100-100001084wof-a3336051.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-29T23:51:07Z"},
-      "notified": null,
+      "current": {"price": 381.88, "merchant": "Cyberport Stores Deutschland", "url": "https://geizhals.de/amd-ryzen-7-9800x3d-100-100001084wof-a3336051.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-30T04:55:55Z"},
+      "notified": {"price": 381.88, "at": "2026-12-30T04:55:55Z", "kinds": ["drop"]},
       "history": [
         ["2026-10-01T10:26:36Z", 389.0, "geizhals"],
         ["2026-10-02T13:34:13Z", 383.0, "geizhals"],
@@ -376,7 +377,8 @@
         ["2026-12-27T02:42:48Z", 369.0, "geizhals"],
         ["2026-12-29T02:45:20Z", 379.0, "geizhals"],
         ["2026-12-29T18:13:24Z", 381.88, "billiger"],
-        ["2026-12-29T23:51:07Z", 399.07, "geizhals"]
+        ["2026-12-29T23:51:07Z", 399.07, "geizhals"],
+        ["2026-12-30T04:55:55Z", 381.88, "geizhals"]
       ]
     },
     "fan-matrix-pro-120-white-forward": {
@@ -512,7 +514,7 @@
       ]
     },
     "gpu-asus-tuf-5070ti-oc-white": {
-      "current": null,
+      "current": {"price": 1589.0, "merchant": "galaxus", "url": "https://geizhals.de/asus-tuf-gaming-geforce-rtx-5070-ti-oc-white-90yv0md3-m0na00-a3480862.html?hloc=de", "source": "geizhals", "availability": "unavailable", "since": "2026-12-30T04:55:55Z"},
       "notified": {"price": 1849.73, "at": "2026-11-18T10:29:20Z", "kinds": ["drop"]},
       "history": [
         ["2026-10-01T10:26:36Z", 1413.01, "geizhals"],
@@ -1101,7 +1103,7 @@
       ]
     },
     "ssd-kingston-kc3000-2tb": {
-      "current": {"price": 359.0, "merchant": "notebooksbilliger.de", "url": "https://geizhals.de/kingston-kc3000-pcie-4-0-nvme-ssd-2tb-skc3000s-2048g-a2621457.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-01T16:25:16Z"},
+      "current": {"price": 395.8, "merchant": "reichelt.de", "url": "https://geizhals.de/kingston-kc3000-pcie-4-0-nvme-ssd-2tb-skc3000s-2048g-a2621457.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-30T04:55:55Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 319.98, "geizhals"],
@@ -1113,11 +1115,12 @@
         ["2026-10-30T00:05:22Z", 329.99, "geizhals"],
         ["2026-11-10T09:36:41Z", 339.99, "geizhals"],
         ["2026-11-18T10:29:20Z", 339.0, "geizhals"],
-        ["2026-12-01T16:25:16Z", 359.0, "geizhals"]
+        ["2026-12-01T16:25:16Z", 359.0, "geizhals"],
+        ["2026-12-30T04:55:55Z", 395.8, "geizhals"]
       ]
     },
     "ssd-lexar-nm790-2tb": {
-      "current": {"price": 369.0, "merchant": "Mindfactory", "url": "https://geizhals.de/lexar-nm690-2tb-lnm790x002t-rnnn-a2956595.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-11-10T22:30:00Z"},
+      "current": {"price": 375.89, "merchant": "playox.de", "url": "https://geizhals.de/lexar-nm690-2tb-lnm790x002t-rnnn-a2956595.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-30T04:55:55Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 279.99, "geizhals"],
@@ -1132,7 +1135,8 @@
         ["2026-10-30T00:05:22Z", 348.99, "geizhals"],
         ["2026-10-31T02:00:10Z", 340.0, "geizhals"],
         ["2026-11-04T21:23:31Z", 349.0, "geizhals"],
-        ["2026-11-10T22:30:00Z", 369.0, "geizhals"]
+        ["2026-11-10T22:30:00Z", 369.0, "geizhals"],
+        ["2026-12-30T04:55:55Z", 375.89, "geizhals"]
       ]
     },
     "ssd-samsung-990-evo-plus-2tb": {
