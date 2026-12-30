@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T04:55:55Z",
+  "updated_at": "2026-12-30T12:34:33Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-16T07:51:44Z"},
@@ -287,7 +287,7 @@
       ]
     },
     "cpu-9800x3d": {
-      "current": {"price": 381.88, "merchant": "Cyberport Stores Deutschland", "url": "https://geizhals.de/amd-ryzen-7-9800x3d-100-100001084wof-a3336051.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-30T04:55:55Z"},
+      "current": {"price": 399.0, "merchant": "hardwaregrid", "url": "https://www.billiger.de/products/5107733300-amd-ryzen-7-9800x3d-4-70-5-20-ghz-boxed-ohne-kuehler-100-100001084wof", "source": "billiger", "availability": "unknown", "since": "2026-12-30T12:34:33Z"},
       "notified": {"price": 381.88, "at": "2026-12-30T04:55:55Z", "kinds": ["drop"]},
       "history": [
         ["2026-10-01T10:26:36Z", 389.0, "geizhals"],
@@ -378,7 +378,8 @@
         ["2026-12-29T02:45:20Z", 379.0, "geizhals"],
         ["2026-12-29T18:13:24Z", 381.88, "billiger"],
         ["2026-12-29T23:51:07Z", 399.07, "geizhals"],
-        ["2026-12-30T04:55:55Z", 381.88, "geizhals"]
+        ["2026-12-30T04:55:55Z", 381.88, "geizhals"],
+        ["2026-12-30T12:34:33Z", 399.0, "billiger"]
       ]
     },
     "fan-matrix-pro-120-white-forward": {
@@ -1002,7 +1003,7 @@
       ]
     },
     "ram-vengeance-rgb-white-c30w": {
-      "current": {"price": 936.61, "merchant": "galaxus", "url": "https://geizhals.de/corsair-vengeance-rgb-weiss-dimm-kit-32gb-cmh32gx5m2b6000c30w-a3000831.html?hloc=de", "source": "geizhals", "availability": "unavailable", "since": "2026-12-29T23:51:07Z"},
+      "current": {"price": 936.51, "merchant": "Galaxus.de", "url": "https://www.billiger.de/products/4560508961-corsair-vengeance-rgb-ddr5-6000-32gb-kit-2x16gb-cl30-weiss-cmh32gx5m2b6000c30w", "source": "billiger", "availability": "unknown", "since": "2026-12-30T12:34:33Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 599.0, "geizhals"],
@@ -1038,7 +1039,8 @@
         ["2026-12-26T08:54:14Z", 704.99, "geizhals"],
         ["2026-12-26T23:23:34Z", 704.99, "billiger"],
         ["2026-12-27T02:42:48Z", 704.99, "geizhals"],
-        ["2026-12-29T18:13:24Z", 936.61, "billiger"]
+        ["2026-12-29T18:13:24Z", 936.61, "billiger"],
+        ["2026-12-30T12:34:33Z", 936.51, "billiger"]
       ]
     },
     "ram-vengeance-rgb-white-z30w": {
@@ -1173,7 +1175,7 @@
       ]
     },
     "ssd-wd-black-sn7100-2tb": {
-      "current": {"price": 398.99, "merchant": "Mindfactory", "url": "https://geizhals.de/western-digital-wd-black-sn7100-nvme-ssd-2tb-wds200t4x0e-00cja0-a3372712.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-29T23:51:07Z"},
+      "current": {"price": 369.0, "merchant": "POS-TEC", "url": "https://www.billiger.de/products/5154842711-western-digital-wd-black-sn7100-nvme-m-2-2280-ssd-2-tb", "source": "billiger", "availability": "unknown", "since": "2026-12-30T12:34:33Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 271.9, "geizhals"],
@@ -1313,7 +1315,8 @@
         ["2026-12-28T19:44:51Z", 369.0, "billiger"],
         ["2026-12-29T02:45:20Z", 398.99, "geizhals"],
         ["2026-12-29T10:25:20Z", 369.0, "billiger"],
-        ["2026-12-29T23:51:07Z", 398.99, "geizhals"]
+        ["2026-12-29T23:51:07Z", 398.99, "geizhals"],
+        ["2026-12-30T12:34:33Z", 369.0, "billiger"]
       ]
     },
     "ssd-wd-black-sn850x-2tb": {
