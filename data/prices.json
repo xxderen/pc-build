@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T12:34:33Z",
+  "updated_at": "2026-12-30T20:01:46Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-16T07:51:44Z"},
@@ -149,7 +149,7 @@
       ]
     },
     "cover-aurora-learn-24pin-white": {
-      "current": {"price": 43.52, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527548729", "source": "shopify", "availability": "in_stock", "since": "2026-12-29T18:13:24Z"},
+      "current": {"price": 43.78, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527548729", "source": "shopify", "availability": "in_stock", "since": "2026-12-30T20:01:46Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 40.86, "shopify"],
@@ -214,11 +214,12 @@
         ["2026-12-23T17:00:14Z", 43.45, "shopify"],
         ["2026-12-24T16:43:20Z", 43.38, "shopify"],
         ["2026-12-28T19:44:51Z", 43.46, "shopify"],
-        ["2026-12-29T18:13:24Z", 43.52, "shopify"]
+        ["2026-12-29T18:13:24Z", 43.52, "shopify"],
+        ["2026-12-30T20:01:46Z", 43.78, "shopify"]
       ]
     },
     "cover-aurora-learn-3x8pin-white": {
-      "current": {"price": 43.52, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527614265", "source": "shopify", "availability": "in_stock", "since": "2026-12-29T18:13:24Z"},
+      "current": {"price": 43.78, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/aurora-learn-argb-psu-cover?variant=51360527614265", "source": "shopify", "availability": "in_stock", "since": "2026-12-30T20:01:46Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 40.86, "shopify"],
@@ -283,11 +284,12 @@
         ["2026-12-23T17:00:14Z", 43.45, "shopify"],
         ["2026-12-24T16:43:20Z", 43.38, "shopify"],
         ["2026-12-28T19:44:51Z", 43.46, "shopify"],
-        ["2026-12-29T18:13:24Z", 43.52, "shopify"]
+        ["2026-12-29T18:13:24Z", 43.52, "shopify"],
+        ["2026-12-30T20:01:46Z", 43.78, "shopify"]
       ]
     },
     "cpu-9800x3d": {
-      "current": {"price": 399.0, "merchant": "hardwaregrid", "url": "https://www.billiger.de/products/5107733300-amd-ryzen-7-9800x3d-4-70-5-20-ghz-boxed-ohne-kuehler-100-100001084wof", "source": "billiger", "availability": "unknown", "since": "2026-12-30T12:34:33Z"},
+      "current": {"price": 399.99, "merchant": "ARLT Computer", "url": "https://geizhals.de/amd-ryzen-7-9800x3d-100-100001084wof-a3336051.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-30T20:01:46Z"},
       "notified": {"price": 381.88, "at": "2026-12-30T04:55:55Z", "kinds": ["drop"]},
       "history": [
         ["2026-10-01T10:26:36Z", 389.0, "geizhals"],
@@ -379,11 +381,12 @@
         ["2026-12-29T18:13:24Z", 381.88, "billiger"],
         ["2026-12-29T23:51:07Z", 399.07, "geizhals"],
         ["2026-12-30T04:55:55Z", 381.88, "geizhals"],
-        ["2026-12-30T12:34:33Z", 399.0, "billiger"]
+        ["2026-12-30T12:34:33Z", 399.0, "billiger"],
+        ["2026-12-30T20:01:46Z", 399.99, "geizhals"]
       ]
     },
     "fan-matrix-pro-120-white-forward": {
-      "current": {"price": 21.19, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644160313", "source": "shopify", "availability": "in_stock", "since": "2026-12-29T18:13:24Z"},
+      "current": {"price": 21.32, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644160313", "source": "shopify", "availability": "in_stock", "since": "2026-12-30T20:01:46Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 19.9, "shopify"],
@@ -437,11 +440,12 @@
         ["2026-12-23T17:00:14Z", 21.16, "shopify"],
         ["2026-12-24T16:43:20Z", 21.13, "shopify"],
         ["2026-12-28T19:44:51Z", 21.17, "shopify"],
-        ["2026-12-29T18:13:24Z", 21.19, "shopify"]
+        ["2026-12-29T18:13:24Z", 21.19, "shopify"],
+        ["2026-12-30T20:01:46Z", 21.32, "shopify"]
       ]
     },
     "fan-matrix-pro-120-white-reverse": {
-      "current": {"price": 21.19, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644193081", "source": "shopify", "availability": "in_stock", "since": "2026-12-29T18:13:24Z"},
+      "current": {"price": 21.32, "merchant": "asiahorse.store (USD→EUR, inkl. 19 % MwSt. geschätzt)", "url": "https://asiahorse.store/products/matrix-pro-360mm-argb-fan-all-in-one?variant=54327644193081", "source": "shopify", "availability": "in_stock", "since": "2026-12-30T20:01:46Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 19.9, "shopify"],
@@ -503,7 +507,8 @@
         ["2026-12-23T17:00:14Z", 21.16, "shopify"],
         ["2026-12-24T16:43:20Z", 21.13, "shopify"],
         ["2026-12-28T19:44:51Z", 21.17, "shopify"],
-        ["2026-12-29T18:13:24Z", 21.19, "shopify"]
+        ["2026-12-29T18:13:24Z", 21.19, "shopify"],
+        ["2026-12-30T20:01:46Z", 21.32, "shopify"]
       ]
     },
     "gpu-asus-tuf-5070ti-btf-oc-white": {
@@ -658,7 +663,7 @@
       ]
     },
     "gpu-inno3d-x3-oc-white": {
-      "current": {"price": 1624.2, "merchant": "Jacob Elektronik direkt", "url": "https://geizhals.de/inno3d-geforce-rtx-5070-ti-x3-oc-white-n507t3-16d7x-176068w-a3394854.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-29T10:25:20Z"},
+      "current": {"price": 1639.0, "merchant": "reichelt.de", "url": "https://geizhals.de/inno3d-geforce-rtx-5070-ti-x3-oc-white-n507t3-16d7x-176068w-a3394854.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-30T20:01:46Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 1279.0, "geizhals"],
@@ -678,7 +683,8 @@
         ["2026-12-17T22:39:31Z", 1558.99, "geizhals"],
         ["2026-12-24T09:08:01Z", 1559.0, "geizhals"],
         ["2026-12-28T19:44:51Z", 1618.69, "geizhals"],
-        ["2026-12-29T10:25:20Z", 1624.2, "geizhals"]
+        ["2026-12-29T10:25:20Z", 1624.2, "geizhals"],
+        ["2026-12-30T20:01:46Z", 1639.0, "geizhals"]
       ]
     },
     "gpu-kfa2-1click-oc-white": {
@@ -727,7 +733,7 @@
       "history": []
     },
     "gpu-zotac-solid-core-oc-white": {
-      "current": {"price": 4611.01, "merchant": "Daisy Mall", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-29T23:51:07Z"},
+      "current": {"price": 4610.99, "merchant": "Daisy Mall", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-30T20:01:46Z"},
       "notified": null,
       "history": [
         ["2026-10-04T09:20:23Z", 1161.49, "geizhals"],
@@ -768,7 +774,8 @@
         ["2026-12-28T19:44:51Z", 1822.72, "geizhals"],
         ["2026-12-29T02:45:20Z", 1829.71, "geizhals"],
         ["2026-12-29T10:25:20Z", 1581.05, "geizhals"],
-        ["2026-12-29T23:51:07Z", 4611.01, "geizhals"]
+        ["2026-12-29T23:51:07Z", 4611.01, "geizhals"],
+        ["2026-12-30T20:01:46Z", 4610.99, "geizhals"]
       ]
     },
     "hub-asiahorse-umbra": {
@@ -807,7 +814,7 @@
       ]
     },
     "mon-asus-rog-strix-xg27aqdmgr-gen2": {
-      "current": {"price": 426.87, "merchant": "playox.de", "url": "https://geizhals.de/asus-rog-strix-oled-xg27aqdmg-gen2-xg27aqdmgr-90lm0cc0-b01171-a3610427.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-24T09:08:01Z"},
+      "current": {"price": 427.86, "merchant": "playox.de", "url": "https://geizhals.de/asus-rog-strix-oled-xg27aqdmg-gen2-xg27aqdmgr-90lm0cc0-b01171-a3610427.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-30T20:01:46Z"},
       "notified": {"price": 418.99, "at": "2026-11-30T01:47:32Z", "kinds": ["drop"]},
       "history": [
         ["2026-10-01T10:26:36Z", 436.99, "geizhals"],
@@ -837,11 +844,12 @@
         ["2026-12-17T06:51:59Z", 427.38, "geizhals"],
         ["2026-12-18T01:55:50Z", 426.32, "geizhals"],
         ["2026-12-19T01:58:39Z", 427.86, "geizhals"],
-        ["2026-12-24T09:08:01Z", 426.87, "geizhals"]
+        ["2026-12-24T09:08:01Z", 426.87, "geizhals"],
+        ["2026-12-30T20:01:46Z", 427.86, "geizhals"]
       ]
     },
     "mon-gigabyte-mo27q28gr": {
-      "current": {"price": 485.98, "merchant": "Amazon.de", "url": "https://geizhals.de/gigabyte-mo27q28gr-a3779801.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-29T02:45:20Z"},
+      "current": {"price": 485.87, "merchant": "x-kom", "url": "https://geizhals.de/gigabyte-mo27q28gr-a3779801.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-30T20:01:46Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 511.13, "geizhals"],
@@ -879,7 +887,8 @@
         ["2026-12-16T07:51:44Z", 429.0, "geizhals"],
         ["2026-12-23T21:53:03Z", 459.0, "geizhals"],
         ["2026-12-27T09:48:43Z", 458.25, "geizhals"],
-        ["2026-12-29T02:45:20Z", 485.98, "geizhals"]
+        ["2026-12-29T02:45:20Z", 485.98, "geizhals"],
+        ["2026-12-30T20:01:46Z", 485.87, "geizhals"]
       ]
     },
     "mon-msi-mag-272qp-qd-oled-x24": {
@@ -964,7 +973,7 @@
       ]
     },
     "paste-mx6-2g": {
-      "current": {"price": 22.08, "merchant": "snogard", "url": "https://geizhals.de/arctic-mx-6-actcp00079a-a2841235.html?hloc=de", "source": "geizhals", "availability": "unavailable", "since": "2026-12-27T09:48:43Z"},
+      "current": {"price": 10.92, "merchant": "Dealon", "url": "https://geizhals.de/arctic-mx-6-actcp00079a-a2841235.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-30T20:01:46Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 3.11, "geizhals"],
@@ -980,7 +989,8 @@
         ["2026-12-13T14:07:48Z", 9.0, "geizhals"],
         ["2026-12-15T16:55:12Z", 8.8, "geizhals"],
         ["2026-12-16T07:51:44Z", 9.0, "geizhals"],
-        ["2026-12-20T16:49:21Z", 9.56, "geizhals"]
+        ["2026-12-20T16:49:21Z", 9.56, "geizhals"],
+        ["2026-12-30T20:01:46Z", 10.92, "geizhals"]
       ]
     },
     "psu-rm1000e-white": {
@@ -1003,7 +1013,7 @@
       ]
     },
     "ram-vengeance-rgb-white-c30w": {
-      "current": {"price": 936.51, "merchant": "Galaxus.de", "url": "https://www.billiger.de/products/4560508961-corsair-vengeance-rgb-ddr5-6000-32gb-kit-2x16gb-cl30-weiss-cmh32gx5m2b6000c30w", "source": "billiger", "availability": "unknown", "since": "2026-12-30T12:34:33Z"},
+      "current": null,
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 599.0, "geizhals"],
@@ -1105,7 +1115,7 @@
       ]
     },
     "ssd-kingston-kc3000-2tb": {
-      "current": {"price": 395.8, "merchant": "reichelt.de", "url": "https://geizhals.de/kingston-kc3000-pcie-4-0-nvme-ssd-2tb-skc3000s-2048g-a2621457.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-30T04:55:55Z"},
+      "current": {"price": 407.44, "merchant": "bueromarkt-ag.de", "url": "https://geizhals.de/kingston-kc3000-pcie-4-0-nvme-ssd-2tb-skc3000s-2048g-a2621457.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-30T20:01:46Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 319.98, "geizhals"],
@@ -1118,7 +1128,8 @@
         ["2026-11-10T09:36:41Z", 339.99, "geizhals"],
         ["2026-11-18T10:29:20Z", 339.0, "geizhals"],
         ["2026-12-01T16:25:16Z", 359.0, "geizhals"],
-        ["2026-12-30T04:55:55Z", 395.8, "geizhals"]
+        ["2026-12-30T04:55:55Z", 395.8, "geizhals"],
+        ["2026-12-30T20:01:46Z", 407.44, "geizhals"]
       ]
     },
     "ssd-lexar-nm790-2tb": {
@@ -1175,7 +1186,7 @@
       ]
     },
     "ssd-wd-black-sn7100-2tb": {
-      "current": {"price": 369.0, "merchant": "POS-TEC", "url": "https://www.billiger.de/products/5154842711-western-digital-wd-black-sn7100-nvme-m-2-2280-ssd-2-tb", "source": "billiger", "availability": "unknown", "since": "2026-12-30T12:34:33Z"},
+      "current": {"price": 398.99, "merchant": "Mindfactory", "url": "https://geizhals.de/western-digital-wd-black-sn7100-nvme-ssd-2tb-wds200t4x0e-00cja0-a3372712.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-30T20:01:46Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 271.9, "geizhals"],
@@ -1316,7 +1327,8 @@
         ["2026-12-29T02:45:20Z", 398.99, "geizhals"],
         ["2026-12-29T10:25:20Z", 369.0, "billiger"],
         ["2026-12-29T23:51:07Z", 398.99, "geizhals"],
-        ["2026-12-30T12:34:33Z", 369.0, "billiger"]
+        ["2026-12-30T12:34:33Z", 369.0, "billiger"],
+        ["2026-12-30T20:01:46Z", 398.99, "geizhals"]
       ]
     },
     "ssd-wd-black-sn850x-2tb": {
