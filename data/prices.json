@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T01:12:55Z",
+  "updated_at": "2026-12-31T08:18:41Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-16T07:51:44Z"},
@@ -15,7 +15,7 @@
       ]
     },
     "board-b850-aorus-elite-wifi7-ice": {
-      "current": {"price": 195.93, "merchant": "bueromarkt-ag.de", "url": "https://geizhals.de/gigabyte-b850-aorus-elite-wifi7-ice-a3380369.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-30T04:55:55Z"},
+      "current": {"price": 195.93, "merchant": "galaxus", "url": "https://geizhals.de/gigabyte-b850-aorus-elite-wifi7-ice-a3380369.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-31T08:18:41Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 187.4, "geizhals"],
@@ -940,8 +940,8 @@
       ]
     },
     "paste-kryonaut-1g": {
-      "current": {"price": 5.9, "merchant": "Alternate", "url": "https://geizhals.de/thermal-grizzly-kryonaut-waermeleitpaste-tg-k-001-rs-a1297196.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-31T01:12:55Z"},
-      "notified": {"price": 5.9, "at": "2026-12-11T01:04:43Z", "kinds": ["drop", "deal"]},
+      "current": {"price": 6.88, "merchant": "Mindfactory", "url": "https://geizhals.de/thermal-grizzly-kryonaut-waermeleitpaste-tg-k-001-rs-a1297196.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-31T08:18:41Z"},
+      "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 6.88, "geizhals"],
         ["2026-10-06T02:41:07Z", 6.37, "geizhals"],
@@ -970,7 +970,8 @@
         ["2026-12-15T16:55:12Z", 5.89, "geizhals"],
         ["2026-12-22T09:50:13Z", 5.9, "geizhals"],
         ["2026-12-28T19:44:51Z", 5.89, "geizhals"],
-        ["2026-12-31T01:12:55Z", 5.9, "geizhals"]
+        ["2026-12-31T01:12:55Z", 5.9, "geizhals"],
+        ["2026-12-31T08:18:41Z", 6.88, "geizhals"]
       ]
     },
     "paste-mx6-2g": {
@@ -1014,7 +1015,7 @@
       ]
     },
     "ram-vengeance-rgb-white-c30w": {
-      "current": null,
+      "current": {"price": 936.61, "merchant": "galaxus", "url": "https://geizhals.de/corsair-vengeance-rgb-weiss-dimm-kit-32gb-cmh32gx5m2b6000c30w-a3000831.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-31T08:18:41Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 599.0, "geizhals"],
@@ -1051,7 +1052,8 @@
         ["2026-12-26T23:23:34Z", 704.99, "billiger"],
         ["2026-12-27T02:42:48Z", 704.99, "geizhals"],
         ["2026-12-29T18:13:24Z", 936.61, "billiger"],
-        ["2026-12-30T12:34:33Z", 936.51, "billiger"]
+        ["2026-12-30T12:34:33Z", 936.51, "billiger"],
+        ["2026-12-31T08:18:41Z", 936.61, "geizhals"]
       ]
     },
     "ram-vengeance-rgb-white-z30w": {
@@ -1187,7 +1189,7 @@
       ]
     },
     "ssd-wd-black-sn7100-2tb": {
-      "current": {"price": 398.99, "merchant": "Mindfactory", "url": "https://geizhals.de/western-digital-wd-black-sn7100-nvme-ssd-2tb-wds200t4x0e-00cja0-a3372712.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-30T20:01:46Z"},
+      "current": {"price": 369.0, "merchant": "POS-TEC", "url": "https://www.billiger.de/products/5154842711-western-digital-wd-black-sn7100-nvme-m-2-2280-ssd-2-tb", "source": "billiger", "availability": "unknown", "since": "2026-12-31T08:18:41Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 271.9, "geizhals"],
@@ -1329,7 +1331,8 @@
         ["2026-12-29T10:25:20Z", 369.0, "billiger"],
         ["2026-12-29T23:51:07Z", 398.99, "geizhals"],
         ["2026-12-30T12:34:33Z", 369.0, "billiger"],
-        ["2026-12-30T20:01:46Z", 398.99, "geizhals"]
+        ["2026-12-30T20:01:46Z", 398.99, "geizhals"],
+        ["2026-12-31T08:18:41Z", 369.0, "billiger"]
       ]
     },
     "ssd-wd-black-sn850x-2tb": {
