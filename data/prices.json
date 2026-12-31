@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T16:37:42Z",
+  "updated_at": "2026-12-31T22:28:14Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-16T07:51:44Z"},
@@ -737,7 +737,7 @@
       "history": []
     },
     "gpu-zotac-solid-core-oc-white": {
-      "current": {"price": 4610.99, "merchant": "Daisy Mall", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-30T20:01:46Z"},
+      "current": {"price": 4634.16, "merchant": "Daisy Mall", "url": "https://geizhals.de/zotac-gaming-geforce-rtx-5070-ti-solid-core-oc-white-edition-zt-b50710q2-10p-a3489174.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-31T22:28:14Z"},
       "notified": null,
       "history": [
         ["2026-10-04T09:20:23Z", 1161.49, "geizhals"],
@@ -779,7 +779,8 @@
         ["2026-12-29T02:45:20Z", 1829.71, "geizhals"],
         ["2026-12-29T10:25:20Z", 1581.05, "geizhals"],
         ["2026-12-29T23:51:07Z", 4611.01, "geizhals"],
-        ["2026-12-30T20:01:46Z", 4610.99, "geizhals"]
+        ["2026-12-30T20:01:46Z", 4610.99, "geizhals"],
+        ["2026-12-31T22:28:14Z", 4634.16, "geizhals"]
       ]
     },
     "hub-asiahorse-umbra": {
