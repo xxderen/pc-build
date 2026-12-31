@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T20:01:46Z",
+  "updated_at": "2026-12-31T01:12:55Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-16T07:51:44Z"},
@@ -940,7 +940,7 @@
       ]
     },
     "paste-kryonaut-1g": {
-      "current": {"price": 5.89, "merchant": "Mindfactory", "url": "https://geizhals.de/thermal-grizzly-kryonaut-waermeleitpaste-tg-k-001-rs-a1297196.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-28T19:44:51Z"},
+      "current": {"price": 5.9, "merchant": "Alternate", "url": "https://geizhals.de/thermal-grizzly-kryonaut-waermeleitpaste-tg-k-001-rs-a1297196.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-31T01:12:55Z"},
       "notified": {"price": 5.9, "at": "2026-12-11T01:04:43Z", "kinds": ["drop", "deal"]},
       "history": [
         ["2026-10-01T10:26:36Z", 6.88, "geizhals"],
@@ -969,11 +969,12 @@
         ["2026-12-14T23:07:41Z", 5.9, "geizhals"],
         ["2026-12-15T16:55:12Z", 5.89, "geizhals"],
         ["2026-12-22T09:50:13Z", 5.9, "geizhals"],
-        ["2026-12-28T19:44:51Z", 5.89, "geizhals"]
+        ["2026-12-28T19:44:51Z", 5.89, "geizhals"],
+        ["2026-12-31T01:12:55Z", 5.9, "geizhals"]
       ]
     },
     "paste-mx6-2g": {
-      "current": {"price": 10.92, "merchant": "Dealon", "url": "https://geizhals.de/arctic-mx-6-actcp00079a-a2841235.html?hloc=de", "source": "geizhals", "availability": "shortly", "since": "2026-12-30T20:01:46Z"},
+      "current": {"price": 22.08, "merchant": "snogard", "url": "https://geizhals.de/arctic-mx-6-actcp00079a-a2841235.html?hloc=de", "source": "geizhals", "availability": "unavailable", "since": "2026-12-31T01:12:55Z"},
       "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 3.11, "geizhals"],
