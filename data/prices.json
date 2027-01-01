@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T11:38:17Z",
+  "updated_at": "2027-01-01T19:27:07Z",
   "parts": {
     "aio-tryx-panorama-360-white": {
       "current": {"price": 378.88, "merchant": "Aquatuning", "url": "https://geizhals.de/tryx-panorama-argb-360-white-l-p360a-as3m-g1w-a3497067.html?hloc=de", "source": "geizhals", "availability": "in_stock", "since": "2026-12-16T07:51:44Z"},
@@ -1021,8 +1021,8 @@
       ]
     },
     "ram-vengeance-rgb-white-c30w": {
-      "current": {"price": 704.99, "merchant": "Galaxus.de", "url": "https://www.billiger.de/products/4560508961-corsair-vengeance-rgb-ddr5-6000-32gb-kit-2x16gb-cl30-weiss-cmh32gx5m2b6000c30w", "source": "billiger", "availability": "unknown", "since": "2027-01-01T11:38:17Z"},
-      "notified": {"price": 704.99, "at": "2026-12-31T16:37:42Z", "kinds": ["drop"]},
+      "current": {"price": 936.61, "merchant": "Galaxus.de", "url": "https://www.billiger.de/products/4560508961-corsair-vengeance-rgb-ddr5-6000-32gb-kit-2x16gb-cl30-weiss-cmh32gx5m2b6000c30w", "source": "billiger", "availability": "unknown", "since": "2027-01-01T19:27:07Z"},
+      "notified": null,
       "history": [
         ["2026-10-01T10:26:36Z", 599.0, "geizhals"],
         ["2026-10-05T22:49:57Z", 429.99, "geizhals"],
@@ -1061,7 +1061,8 @@
         ["2026-12-30T12:34:33Z", 936.51, "billiger"],
         ["2026-12-31T08:18:41Z", 936.61, "geizhals"],
         ["2026-12-31T16:37:42Z", 704.99, "geizhals"],
-        ["2027-01-01T11:38:17Z", 704.99, "billiger"]
+        ["2027-01-01T11:38:17Z", 704.99, "billiger"],
+        ["2027-01-01T19:27:07Z", 936.61, "billiger"]
       ]
     },
     "ram-vengeance-rgb-white-z30w": {
